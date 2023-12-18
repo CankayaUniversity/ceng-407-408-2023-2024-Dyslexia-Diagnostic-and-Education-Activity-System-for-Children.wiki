@@ -1,0 +1,167 @@
+* Literature Review
+Ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children Literature Review!
+* ABSTRACT
+This study examines the effects, diagnosis, and treatment of dyslexia, a neurological disorder, on children. It aims to determine how to create the most beneficial educational content for children by comparing the software tools used. The study examines dyslexia in two different areas: health and software. The health side of the study is designed to observe children with this disorder better and discuss the disease's effects on children. The software side of the study examines the software used in diagnosing and treating this disorder and the projects that have been done so far. Our study will help you to understand better what dyslexia means for children, to evaluate the tasks done in this regard, and to learn about the diversity of software.
+* 1. Introduction
+* 2. Dyslexia from a health perspective
+* 3. Diagnosis of Dyslexia from a health perspective
+Firstly, to summarize, Dyslexia is a condition that makes it hard for people to read and understand written words. It affects how quickly and accurately they can decode letters into sounds and words. People who are dyslexic may have difficulty decoding speech, recognizing and manipulating basic language sounds, retaining language, and learning letter sounds.
+
+Dyslexia is a brain disorder caused by genetics. People with dyslexia have abnormalities in their brains. The brain is split into two sections: the left part deals with language, and numbers, while the right part handles spatial reasoning [7]. Dyslexia is caused by damage to the left side dyslexiabrain's language center, which results in difficulties with reading, writing and spelling [8].
+
+A dyslexic person has differences in how the brain works and how electrical activity works. Many current ideas look for what causes dyslexia in biology, especially in genes that might make someone more likely to develop it. Some variations in how the brains of individuals with dyslexia and those without learning difficulties function and their anatomical structures have been noted.
+
+Every individual (child or adult) who doubts subjects such as reading, math problems, and focusing should receive an assessment. This assessment is usually carried out in schools, higher education institutions, and psychological counseling. The evaluation should include a comprehensive measurement of reading, spelling, and arithmetic skills. As recent research in the field has shown, an intelligence test or IQ score is not required.
+The diagnosis of dyslexia is made by evaluating the child's reading, writing, and pronunciation skills. A speech and language therapist or a special education teacher usually makes the diagnosis. There are several criteria for the diagnosis of dyslexia:
+
+1. Assessment of potential familial problems, intelligence level, language ability, word
+
+2. Recognition, speaking
+
+3. Assessment of language skills
+
+4. Recognise and understand words
+
+5. Assessment of speech and reading language skills
+
+6. Reading Literacy
+
+7. Vocabulary assessment
+
+8. Assessing the ability to understand and read new and unfamiliar words
+
+9. To assess the functioning of a person's brain in terms of phonology (pronunciation)
+
+Diagnosis can be facilitated by comparing the results with the survey and test results. If family members also have dyslexia, the suspicion of dyslexia increases. At the same time, the indicators used to diagnose developmental dyslexia involve a range of language challenges. — i.e., accuracy in word recognition and difficulties in fluent speech, poor spelling, and solving abilities — the main focus of research into the pathophysiology of the disorder is on the impact of the language processes. The best-known theories about the workings of auditory speech are:
+
+1. The theory of phonological deficit explores difficulties in processing speech sounds, including their storage, manipulation, and reception.
+
+2. The dual difficulty theory, explores difficulties in both sounding out words and naming objects quickly.
+
+** 3.1. Electroencephalogram (EEG)
+
+Electroencephalogram (EEG) can detect dyslexia by describing the electrical signals in the brain. These signals are collected through metal electrodes placed on the scalp. EEG measurements can be compared with other techniques like functional magnetic resonance imaging (fMRI) [9]. EEG is a safe and easy-to-use test. The test produces a signal that can be sorted into five categories:
+
+1. delta (δ)
+
+2. theta (θ)
+
+3. alpha (α)
+
+4. beta (β) and 
+
+5. gamma (γ) bands.
+
+The frequency range bands are displayed in Table 1. Currently, in neuroscience and cognitive studies, EGG is widely used as the most effective aid to diagnose and assist in the analysis, observation, and comprehension of the human brain's internal processes.
+
+* 4. Treatment of Dyslexia from a health perspective
+
+In treating Dyslexia, it is necessary to identify the disorder at the very beginning, determine the symptoms of the child's symptoms, and take a path according to the signs. The treatment to be performed depends on the severity of Dyslexia and psychological symptoms or simultaneous disorders. Drug therapy is not helpful for Dyslexia. But if a dyslexic patient has attention deficit hyperactivity disorder (ADHD), medication for ADHD can also improve their ability to learn inside and outside of school.
+
+** 4.1. Dyslexia treatment methods
+The model for Dyslexia includes two causal and two symptomatic levels that overlap over time. Certain techniques and approaches employed to manage Dyslexia comprise:
+
+*** 4.1.1. To propagate reading features
+
+1. Change the temperature and color of the text
+
+2. Adjust line spacing
+
+3. Place highlights and text components
+
+4. Text-to-speech reading
+
+5. Word guess
+
+6. Vocabulary development
+
+*** 4.1.2. To propagate writing features
+
+1. Spell check and grammar check
+
+2. Word guess
+
+3. Vocabulary development
+
+4. Writing style improvement
+
+*** 4.1.3. To improve pronunciation skills
+
+1. Read aloud
+
+2. Pronunciation record
+
+3. Feedback
+
+** 4.2. Other Methods that Are Effective in the Treatment of Dyslexia
+
+*** 4.2.1. The Orton-Gillingham Method in the Treatment of Dyslexia
+
+Samuel Ortan realized in his study that neurological problems that exist in people cause people to confuse letters and create reading problems [10]. Deciphering reading, writing, and speaking as language teaching, Orton has designed an instructional method to establish a connection between symbols and sounds used in colloquial language [11]. In this method, visual, auditory, and dynamic stimuli are put to work simultaneously. In addition to voicing and visually presenting words in teaching, analyzing each sound contained in the phrase individually tracking the spelling directions of letters with fingers can be expressed as one of the program's main features.
+
+In the method, the students first create sound awareness, and each sound contained in the word is analyzed individually. Then, vowel and consonant letters are put to work, and new comments are taught to students. After this stage, syllabic studies are performed, and the writing stage can be started. The points that should be focused on in teaching are instant and abundant feedback, reading speed, and the realization of good reading.
+The Orton-Gillingham Method Example:
+
+1. Assume the child wants to be taught the letter 'm'. The letter M is written on the card, and the sound of the letter is made.
+
+2. He then asks the child to make the sound of the letter after going over the letter. It is done again until the child learns the symbol and sound of the letter.
+
+3. After this stage, the child writes the letter in the air and on paper, saying the sound of the letter as they write. 
+
+4. Once the child has learned several letters, they are asked to write out deciphered words one letter at a time.
+
+5. Then, words are formed with mixed letters. This step is repeated by forming words with different letters.
+
+6. The printed words are taught to the student by spelling.
+
+7.The words in the book, determined under the teacher's guidance, are read to the student.
+
+*** 4.2.2. The Fernald Method in the Treatment of Dyslexia
+
+The development of this method by Grace Maxwell Fernald, is a method for children with dyslexic and excessive reading difficulties, where visual, auditory, mobile, and tactile senses are put to work, which differs from other multisensory methods in terms of teaching words as a whole [12]. The Fernald method, which is incredibly successful by students over the age of 8, helps the child recognize the letters and words necessary for learning to perform reading activities, as well as helps to eliminate inversion errors and symbol confusion during reading over time [13]. This method can be applied in developing reading and writing activities and other courses where students' interest is concentrated [14].
+
+The Fernald Method consists of 4 steps:
+
+1. The word the child chooses is written on paper using a colored pencil. While reading the word, the child is made to follow the talk with his finger by touching the paper. Then, he is asked to write the comment in his notebook by looking at the word written on paper. The process starts again if the child makes a mistake while watching or writing the word. The situation that should be noted is that the word is always written as a whole.
+
+2. The child reads by looking at the handwritten word and writes from his mind without looking at the word. Correctly spelled words are put into the file alphabetically according to their initials. If he makes a mistake in spelling the word, the first step is repeated. Adding comments to the file continues until a story is created from words. After these operations, the child makes a story with the words he adds to the file and writes the story.
+
+3. In this step, the child has reached the level of learning the words that have been written. For this reason, the process of writing sample words in handwriting is abandoned. The child reads the words he wants to learn by looking at the letters, and then learns by writing. Now he can perform the activity of reading from a book. When there is a word that the child cannot read, it can be helped.
+
+4. In this last step, the child looks at the printed words, repeats them, and can write the comment without looking at the word. He can learn new words from similar terms. The student has now reached a level where he can develop himself.
+
+*** 4.2.3. The Warnke Method in the Treatment of Dyslexia
+
+Recognising the signs of developmental dyslexia has been the main focus of clinical research.The analysis of patient data has helped improve the diagnosis of specific learning problems. This has resulted in the creation of a dependable diagnostic method and useful tools [15]. Creating a comprehensive system to aid and examine kids with developmental Dyslexia has become a significant focus [16].
+
+The technique intends to improve the processing of auditory and visual signals in the central nervous system. It focuses on training the coordination of auditory-motor timing, maintaining balance automatically, and reacting to sound stimuli. These skills are crucial for reading and writing.
+** 4.3. The Brain-Boy Universal Professional (BUMP) Device
+
+Brain-Boy Universal Professional (BUMP) is a tool for testing and improving a child's hearing and vision.It offers activities that children can complete wearing headphones.Based on the findings from the initial assessment, we propose developing a tailored programme to meet the child's individual needs and abilities.
+
+The Brain-Boy Universal device is primarily used to enhance skills. The usage plan is determined by the BUP device's evaluation results, which rank the number of games played per session and the level of difficulty. The device features eight games and enables the adjustment of difficulty based on the user's performance. 
+
+Central auditory and visual processing can be evaluated through Warnke's method tasks that need specific equipment, like headphones [17]:
+
+1. The Visual Brain-Boy game
+
+2. The Auditory Brain-Boy
+
+3. The Klik-Boy game
+
+4. The Sound-Boy game
+
+5. The Sync-Boy
+
+6. The Speed-Boy
+
+7. The Trio-Boy
+
+8. The Long-Boy game
+
+* 5. Algorithms and techniques used in diagnostic applications in dyslexia
+
+* Reference
+
+
+
