@@ -1,3 +1,4 @@
+![resim](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/15322946/e1d4c6ab-1276-4359-97a1-1bc88c352ad8)
 * ABSTRACT
 This study examines the effects, diagnosis, and treatment of dyslexia, a neurological disorder, on children. It aims to determine how to create the most beneficial educational content for children by comparing the software tools used. The study examines dyslexia in two different areas: health and software. The health side of the study is designed to observe children with this disorder better and discuss the disease's effects on children. The software side of the study examines the software used in diagnosing and treating this disorder and the projects that have been done so far. Our study will help you to understand better what dyslexia means for children, to evaluate the tasks done in this regard, and to learn about the diversity of software.
 
@@ -45,7 +46,7 @@ Dyslexia is most commonly diagnosed in childhood. A significant minority of the 
 A higher incidence of comorbid conduct diseases, such as attention deficit hyperactivity disorder (ADHD), has often been attributed to the over-representation of males in referred samples, in males with dyslexia than in females with dyslexia. Fewer studies have investigated the prevalence of poor comprehension. However, in unselected samples, recent studies suggest that between 7.5% and 10% of primary school children are affected by this reading disability. Unlike dyslexia, poor reading comprehension appears to affect similar numbers of males and females. Of course, dyslexia and reading disability are best thought of as extremes of the normal distribution of reading ability. They are not distinct categories, so prevalence rates are a function of the arbitrary cut-off points used to define the disorder [5].
 
 ** 2.5. Effects of Dyslexia?
-
+[[https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/15322946/e1d4c6ab-1276-4359-97a1-1bc88c352ad8]]
 Dyslexia does not have significant effects, but it does have minor effects. Even if someone with dyslexia recognizes speech sounds, they may have difficulty learning their relationships to letters or words. Often seen as a reading disorder, dyslexia can also affect attention and memory, and the areas of the brain that process language.
 
 People with dyslexia have average intelligence and usually have no problems with their vision. Most dyslexic children can do well in school with tutoring or special education programs. Emotional support plays an important role in coping with dyslexia.
