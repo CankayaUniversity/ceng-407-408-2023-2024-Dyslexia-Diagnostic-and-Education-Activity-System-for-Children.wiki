@@ -114,7 +114,7 @@ The system should be designed and operated ethically, considering the well-being
 | Actor               | Actor, Database |
 | Description         | The user logs into the application using their email and password. The user is redirected to the Forgot Password page if the password entered is incorrect. If the user is not registered, they are prompted to go to the Register page. |
 | Precondition        | The user must have the application open and be on the login page. |
-| Scenario            | The user opens the application and is presented with a login page. They enter their email and password. If the login attempt fails, they can reset their password. If they are a new user, to register. |
+| Scenario            | 1. The user opens the application and is presented with a login page. 2. They enter their email and password.  3.If the login attempt fails, they can reset their password.  4.If they are a new user, to register. |
 | Postcondition       | The user successfully logs into the application and is directed to the Main Page, begins the password reset process, or is directed to the registration page. |
 | Exceptions          | Possible exceptions include entering an incorrect password, a failed login attempt due to a system error, or trying to log in with an email that is not registered. |
 | Related Use Cases   | UC-2, UC-3  |
@@ -127,7 +127,7 @@ The system should be designed and operated ethically, considering the well-being
 | Actor               | User, Database |
 | Description         | The user goes through the registration process to create a new account, which includes providing personal details and setting up login credentials. |
 | Precondition        | The user has launched the application and chosen to register a new account. |
-| Scenario            | Upon registering, the user is prompted to enter the necessary information (name, surname, email, password). The information is submitted to the application for account creation. |
+| Scenario            | 1. Upon registering, the user is prompted to enter the necessary information (name, surname, email, password).  2. The information is submitted to the application for account creation. |
 | Postcondition       | If the registration is successful, the user is taken to the Login Page. |
 | Exceptions          | The registration process might only be successful if the user provides valid details, an account with the provided email already exists, or if there is an error during the registration process. |
 | Related Use Cases   | UC-1         |
@@ -140,7 +140,7 @@ The system should be designed and operated ethically, considering the well-being
 | Actor               | User, Database |
 | Description         | The user initiates a password reset process to regain access to their account. |
 | Precondition        | The user must be on the Login page and have already tried to log in or selected the "Forgot Password" option directly. |
-| Scenario            | The user selects "Forgot Password", inputs their email address, and follows the steps, typically including receiving a password reset link via email, creating a new password and confirming the change. |
+| Scenario            | 1. The user selects "Forgot Password", inputs their email address, and follows the steps, typically including receiving a password reset link via email, creating a new password and confirming the change. |
 | Postcondition       | The user has successfully reset their password and is automatically redirected to the Login page. |
 | Exceptions          | Potential exceptions include the system not recognizing the email address, the user being unable to access their email account; alternatively, a system error prevents the password reset process from being completed successfully. |
 | Related Use Cases   | UC-1         |
@@ -157,7 +157,7 @@ The system should be designed and operated ethically, considering the well-being
 | Actor               | User, System |
 | Description         | The user views the application's main page to access the profile, diagnosis, and games. The user accesses the Main Page to navigate to Profile, Diagnosis, or Educational Games. |
 | Precondition        | The user must be logged in to access the Main Page. |
-| Scenario            | After the user logs in, the user is presented with the Main Page. User can choose to view their profile, access the diagnostic tool, or select educational games designed to help with dyslexia. The selected page is displayed. |
+| Scenario            | 1. After the user logs in, the user is presented with the Main Page. 2. User can choose to view their profile, access the diagnostic tool, or select educational games designed to help with dyslexia. 3. The selected page is displayed. |
 | Postcondition       | The user successfully navigates to one of the three options and is engaged with the selected functionality. |
 | Exceptions          | Errors may occur if the user is not logged in or if a system error prevents the Main Page from displaying correctly. Additionally, an error will prompt if the user attempts to access the diagnostic tool or educational games without proper permissions. |
 | Related Use Cases   | UC-5, UC-6, UC-7 |
@@ -170,7 +170,7 @@ The system should be designed and operated ethically, considering the well-being
 | Actor               | User, Database |
 | Description         | The user can view their profile within the application. This typically includes personal information, diagnostic results, and other relevant data stored in the profile. |
 | Precondition        | The user must be logged into the application and located on the Main Page. |
-| Scenario            | The user selects "View Profile". Retrieves and displays the system's profile information. |
+| Scenario            | 1. The user selects "View Profile". Retrieves and displays the system's profile information. |
 | Postcondition       | The user's profile information is readable and presented to him/her orderly. |
 | Exceptions          | Warn when profile information cannot be accessed or there is an error retrieving profile data from the database. |
 | Related Use Cases   | UC-4 |
@@ -183,7 +183,7 @@ The system should be designed and operated ethically, considering the well-being
 | Actor               | User, System |
 | Description         | It directs the user to the main diagnostic page within the application, making it easier to access diagnostic information. The diagnostic page can provide preliminary diagnostic results, historical data, and recommendations based on the user's specific preliminary diagnosis of dyslexia. |
 | Precondition        | The user must be logged in and present on the application's Main Page. |
-| Scenario            | The user selects the "Preliminary diagnosis" option on the Home Page. The system directs them to the main diagnosis page, where they can see detailed information about the dyslexia diagnosis and start testing. |
+| Scenario            | 1. The user selects the "Preliminary diagnosis" option on the Home Page. 2. The system directs them to the main diagnosis page, where they can see detailed information about the dyslexia diagnosis and start testing. |
 | Postcondition       | The user is redirected to the diagnostic page, where he can interact with the diagnostic information, better understand his condition, and access relevant functionalities or recommendations provided by the application. |
 | Exceptions          | If there is a problem navigating the system or the diagnostic page fails to load, it will issue an error to try again. |
 | Related Use Cases   | UC-4 |
@@ -196,7 +196,7 @@ The system should be designed and operated ethically, considering the well-being
 | Actor               | User |
 | Description         | Allows users to access the application's Educational Games from the Home Page. It is the first stage in the process of a user navigating games designed to help dyslexia. |
 | Precondition        | The user must be logged in and present on the application's Main Page. |
-| Scenario            | The user clicks on "View Educational Game" on the Home Page. The system directs the user to the Educational Games Home page. |
+| Scenario            | 1. The user clicks on "View Educational Game" on the Home Page. 2. The system directs the user to the Educational Games Home page. |
 | Postcondition       | The user enters the Educational Game section and can browse, select, and interact with the available games. |
 | Exceptions          | The Educational Games section cannot be accessed due to system problems or an error when loading game content. |
 | Related Use Cases   | UC-4 |
@@ -212,7 +212,7 @@ The system should be designed and operated ethically, considering the well-being
 | Actor               | Actor |
 | Description         | The user uses the main page to access the diagnosis page. The user can access the diagnosis and security information page on the diagnosis page. The user clicks "Start Diagnosis" and then plays the first Diagnosis game. After completing each game, the user's average accuracy is calculated and displayed. |
 | Precondition        | The user must be logged in to access the Main Page. |
-| Scenario            | The user navigates to the diagnosis page from the main page. The diagnosis page displays information about the user's diagnosis. The user navigates to the diagnosis and security information page. The diagnosis and security information page is displayed. The user starts the first game. The game is launched. The game is completed. Accuracy is calculated and displayed. |
+| Scenario            | 1. The user navigates to the diagnosis page from the main page. 2. The diagnosis page displays information about the user's diagnosis. The user navigates to the diagnosis and security information page. 3. The diagnosis and security information page is displayed. 4. The user starts the first game. 5. The game is launched. The game is completed. 6. Accuracy is calculated and displayed. |
 | Postcondition       | The user receives their average accuracy after completing all games and can navigate back to the Main Page. |
 | Exceptions          | If a game is not completed or there is an error in displaying accuracy, the user may not receive the total average accuracy. |
 | Related Use Cases   | Main Page, Letter Matching Game, Navigation Skills Game, Symmetry Game |
@@ -225,7 +225,7 @@ The system should be designed and operated ethically, considering the well-being
 | Actor               | Actor, System, Database |
 | Description         | The User reaches the Diagnostics Page after selecting "View Diagnostics" on the Home Page. This page provides information about the preliminary diagnostic test and data security. It provides a start button to start the test or an exit option to return to the Main Page. |
 | Precondition        | The user must be logged in and access the Main Page. You must have clicked the View Diagnosis button on the Main Page. |
-| Scenario            | The user selects “View Diagnostics”. Show information and options to start or exit the test. |
+| Scenario            | 1.The user selects “View Diagnostics”. 2. Show information and options to start or exit the test. |
 | Postcondition       | The user starts the diagnostic test or returns to the Main Page. |
 | Exceptions          | The user may decide not to continue testing. |
 | Related Use Cases   | UC-4, UC-11 |
@@ -238,7 +238,7 @@ The system should be designed and operated ethically, considering the well-being
 | Actor               | Actor, System, Database |
 | Description         | After completing the third game, the user is automatically directed to the information page, where the overall average accuracy and a preliminary diagnosis based on percentage accuracy are provided. |
 | Precondition        | The user may have completed the Letter Matching game and the test. The user may have completed the first two games (Letter Matching and Navigation Skills) and finished the test. The user may have completed all three games (Letter Matching, Navigation Skills, and Symmetry Game). |
-| Scenario            | The user presses the finish test button. The user is given the Total Accuracy Average and Information. When the user clicks exit, the user returns to the Main menu. |
+| Scenario            | 1. The user presses the finish test button. 2. The user is given the Total Accuracy Average and Information. 3. When the user clicks exit, the user returns to the Main menu. |
 | Postcondition       | The user receives the overall average accuracy and preliminary diagnosis with the option to return to the Home Page. |
 | Exceptions          | The user may exit the game before completing the second and third games. |
 | Related Use Cases   | UC-4 |
@@ -344,7 +344,7 @@ The system should be designed and operated ethically, considering the well-being
 | Actor             | Admin, System, Database                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | Description       | This use case encompasses all the activities an Admin can perform on the main page of the system, including content moderation, analytics review, game content updates, diagnosis of game content updates, and handling support requests.                                                                                                                                                                                                          |
 | Precondition      | Admin must be authenticated and authorized to access the main admin page and its functions.                                                                                                                                                                                                                                                                                                                                                    |
-| Scenario          | Admin logs into the system with admin credentials. The system directs the Admin to the main page dashboard. Admin chooses an activity from the dashboard: Moderate Content, View Analytics, Update Game Content, Update Diagnosis Game Content, or Handle Support Requests. Admin completes the chosen activity using the system's tools and interfaces. The system processes the changes or updates made by the Admin. The system updates the Admin with the status of the activity and logs the action. Admin logs out or chooses another activity. |
+| Scenario          | 1. Admin logs into the system with admin credentials. 2. The system directs the Admin to the main page dashboard. 3. Admin chooses an activity from the dashboard: Moderate Content, View Analytics, Update Game Content, Update Diagnosis Game Content, or Handle Support Requests. 4. Admin completes the chosen activity using the system's tools and interfaces. 5. The system processes the changes or updates made by the Admin. 6. The system updates the Admin with the status of the activity and logs the action. 7. Admin logs out or chooses another activity. |
 | Postcondition     | The system reflects any changes or updates made by the Admin, maintaining data integrity and ensuring all user interactions are logged.	                                                                                                                                                                                                                                                                                                   |
 | Exceptions        | If the Admin attempts an unauthorized activity, the system restricts access and logs the attempt. If there is a system error during any activity, the system notifies the Admin and logs the error. If incorrect data is submitted, the system rejects the changes and requests the Admin to correct the data.                                                                                                                                  |
 | Related Use Cases | All specific use cases under the Admin main page (Moderate Content, View Analytics, Update Game Content, Update Diagnosis Game Content, Handle Support Requests) are interrelated as part of the Admin's responsibilities.                                                                                                                                                                                                                    |
@@ -381,7 +381,7 @@ The system should be designed and operated ethically, considering the well-being
 | Actor             | Admin                                                                                                                                                                     |
 | Description       | The Admin updates the game's content to provide new features, bug fixes, or enhancements to the players.                                                                  |
 | Precondition      | Admin is authenticated and has the necessary permissions.                                                                                                                 |
-| Scenario          | Admin logs into the admin portal. Select the content update section. Uploads new game assets or edits existing ones. Submits changes for review. Publishes the updates. |
+| Scenario          | 1. Admin logs into the admin portal. Select the content update section. 2. Uploads new game assets or edits existing ones. 3. Submits changes for review. Publishes the updates. |
 | Postcondition     | Game content is successfully updated.                                                                                                                                     |
 | Exceptions        | Upload fails, incorrect file format, unauthorized changes.                                                                                                                |
 | Related Use Cases | UC-18, UC-19                                                                                                                                                              |
@@ -394,7 +394,7 @@ The system should be designed and operated ethically, considering the well-being
 | Actor             | Admin                                                                                                                              |
 | Description       | Admin updates diagnostic tools and scripts in the game to ensure proper functioning and to fix any identified issues.               |
 | Precondition      | Admin has logged in with sufficient privileges.                                                                                    |
-| Scenario          | Admin accesses the diagnostics section. Review current diagnostic tools and scripts. Implements updates or corrections. Tests the updated diagnostics. |
+| Scenario          | 1. Admin accesses the diagnostics section. 2. Review current diagnostic tools and scripts. 3. Implements updates or corrections. Tests the updated diagnostics. |
 | Postcondition     | Diagnostic tools are up to date.                                                                                                   |
 | Exceptions        | Diagnostics fail, and updates are not compatible.                                                                                  |
 | Related Use Cases | Handle Support Requests.                                                                                                           |
@@ -407,7 +407,7 @@ The system should be designed and operated ethically, considering the well-being
 | Actor             | Admin                                                                                                                                                                             |
 | Description       | Admin reviews and responds to user support requests submitted through the system.                                                                                                 |
 | Precondition      | Admin must be logged in and have access to the support request dashboard.                                                                                                         |
-| Scenario          | Admin logs into the system. Navigate to the support request dashboard. Selects a support request from the queue. Review the request details. Takes appropriate action to resolve the request. Updates the support request status. Communicates the resolution to the user. |
+| Scenario          | 1. Admin logs into the system. Navigate to the support request dashboard. 2. Selects a support request from the queue. 3. Review the request details. 4. Takes appropriate action to resolve the request. Updates the support request status. 5. Communicates the resolution to the user. |
 | Postcondition     | The support request is resolved, and the user is informed of the resolution. The support request status is updated accordingly.                                                   |
 | Exceptions        | If the admin cannot resolve the request, it is escalated to a higher level. If the support request details are incomplete, the admin contacts the user for more information.      |
 | Related Use Cases | UC-4, UC-10                                                                                                                                                                       |
