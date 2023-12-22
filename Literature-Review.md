@@ -1,8 +1,7 @@
-![resim](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/15322946/e1d4c6ab-1276-4359-97a1-1bc88c352ad8)
-* ABSTRACT
+#  ABSTRACT
 This study examines the effects, diagnosis, and treatment of dyslexia, a neurological disorder, on children. It aims to determine how to create the most beneficial educational content for children by comparing the software tools used. The study examines dyslexia in two different areas: health and software. The health side of the study is designed to observe children with this disorder better and discuss the disease's effects on children. The software side of the study examines the software used in diagnosing and treating this disorder and the projects that have been done so far. Our study will help you to understand better what dyslexia means for children, to evaluate the tasks done in this regard, and to learn about the diversity of software.
 
-* 1. Introduction
+#  1. Introduction
 
 Dyslexia is characterized by an unexpected difficulty in reading in children and adults who otherwise possess the intelligence, motivation, and schooling necessary for accurate and fluent reading. Dyslexia (or specific reading disability) is the most common and most carefully studied of the learning disabilities, affecting 80 percent of all those identified as learning disabled [1]. Although the diagnosis and implications of dyslexia were once quite uncertain, recent advances in our knowledge of its epidemiology, neurobiology, and genetics, as well as of the cognitive influences on this disorder, now allow physicians to approach dyslexia within the framework of a traditional medical model. Dyslexia, which has six types (Phonological Dyslexia, Surface Dyslexia, Visual dyslexia, Primary Dyslexia, Secondary (Developmental) Dyslexia, and Trauma Dyslexia), begins to be seen chiefly in childhood. 
 
@@ -10,20 +9,20 @@ Dyslexia is caused by impairment in the language processing center in the brain'
 
 Many applications have been developed to identify or treat dyslexia. The algorithms used in these applications are classification algorithms and kNN algorithm-like algorithms. The common language used for such algorithms is the Python programming language. Python is a programming language because it has built-in machine learning algorithms and is open source. These applications are educational games developed to support individuals' learning processes and are designed to motivate them and attract their attention. Such applications are made considering the participation of various stakeholders such as teachers, students, psychologists, software engineers, and more. When we look at the various mobile applications designed to diagnose children with learning disabilities in the mobile application world, the most downloaded and voted on are the Dyslexia Quiz, Reversals For Dyslexia, and Smartex. Innovative Exercises are Dyslexia AI, Auto Train Brain, Read&Write Gold, Speechify, Dyslexia Quest, Writing Wizard, and Simplex Spelling Light.
 
-* 2. Dyslexia from a health perspective
+#  2. Dyslexia from a health perspective
 
-** 2.1. What is Dyslexia?
+##  2.1. What is Dyslexia?
 
 Dyslexia is a neurodevelopmental condition characterized by slow and imprecise word identification. Dyslexia has been a feature of every culture study, and growing evidence suggests that its neurobiological and neurocognitive underpinnings resemble each other across languages [2].
 
-** 2.2 What Causes Dyslexia?
+##  2.2 What Causes Dyslexia?
 
 The reasons for dyslexia are not fully understood. It may be linked to genetic factors or other factors that may affect brain development. It may be related to an impairment in the brain's ability to process phonemes. It is not caused by an intellectual disability and is neurobiological in origin. It is not caused by an intellectual disability and is neurobiological in origin. Olson did not find any obvious cultural or obvious biological (ie brain-damaged) causes of dyslexic problems other than the usual genetic and environmental conditions [3]. 
 
 As with all behavioral disorders, the cause of dyslexia is multifactorial and associated with multiple genes and environmental risk factors. Dyslexia is a familial disorder with moderate heritability, and replicated linkage studies have linked nine risk loci (DYX1-DYX9), although not all studies have replicated these findings. The major advance in dyslexia genetics since the last Lancet seminar was the identification of six candidate genes [4].
 
 
-** 2.3. Which Types of Dyslexia Have?
+## 2.3. Which Types of Dyslexia Have?
 
 There are six different types of dyslexia. These;
 
@@ -39,13 +38,13 @@ There are six different types of dyslexia. These;
 
 6. Trauma dyslexia: This occurs in adults or children. It occurs when the brain is damaged by trauma or disease.
 
-** 2.4. Age Groups Affected by Dyslexia
+##  2.4. Age Groups Affected by Dyslexia
 
 Dyslexia is most commonly diagnosed in childhood. A significant minority of the child population is affected by this disease. Prevalence rates vary according to the criteria used to define the disease, the measures used to assess reading ability, and environmental factors. The prevalence rates of dyslexia vary between 3 % and 15 % of children of school age. Several epidemiological studies have reported that dyslexia is slightly more common in males than females. However, a meta-review of all these studies showed that dyslexia is diagnosed more often in males than in females, and in studies of the samples cited, the ratio of males to females was up to six times higher. 
 
 A higher incidence of comorbid conduct diseases, such as attention deficit hyperactivity disorder (ADHD), has often been attributed to the over-representation of males in referred samples, in males with dyslexia than in females with dyslexia. Fewer studies have investigated the prevalence of poor comprehension. However, in unselected samples, recent studies suggest that between 7.5% and 10% of primary school children are affected by this reading disability. Unlike dyslexia, poor reading comprehension appears to affect similar numbers of males and females. Of course, dyslexia and reading disability are best thought of as extremes of the normal distribution of reading ability. They are not distinct categories, so prevalence rates are a function of the arbitrary cut-off points used to define the disorder [5].
 
-** 2.5. Effects of Dyslexia?
+## 2.5. Effects of Dyslexia?
 [[https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/15322946/e1d4c6ab-1276-4359-97a1-1bc88c352ad8]]
 Dyslexia does not have significant effects, but it does have minor effects. Even if someone with dyslexia recognizes speech sounds, they may have difficulty learning their relationships to letters or words. Often seen as a reading disorder, dyslexia can also affect attention and memory, and the areas of the brain that process language.
 
@@ -53,60 +52,64 @@ People with dyslexia have average intelligence and usually have no problems with
 
 Although there is no specific treatment for dyslexia, early diagnosis and intervention give the best results. However, in some cases, dyslexia may go undiagnosed for years and not be recognized until adulthood. However, it is never too late to get help and support for dyslexia.
 
-** 2.6. Essential Metrics of Dyslexia
+## 2.6. Essential Metrics of Dyslexia
 
 The above are the essential metrics of dyslexia 
-***2.6.1. Hearing and Speech Metrics
+### 2.6.1. Hearing and Speech Metrics
 
-1. Phonological awareness: This is the ability to recognize and manipulate the sounds in words. 
+* Phonological awareness: This is the ability to recognize and manipulate the sounds in words. 
 
-2. Rapid naming: This is the ability to name objects or symbols quickly. People with dyslexia may be slower than average at rapid naming tasks.
+* Rapid naming: This is the ability to name objects or symbols quickly. People with dyslexia may be slower than average at rapid naming tasks.
 
-3. Articulation: This is the ability to produce speech sounds correctly. People with dyslexia may have difficulty with articulation, which can lead to speech errors such as lisping or dropping sounds.
+* Articulation: This is the ability to produce speech sounds correctly. People with dyslexia may have difficulty with articulation, which can lead to speech errors such as lisping or dropping sounds.
 
-*** 2.6.2. Vision, Reading, and Spelling metrics
+### 2.6.2. Vision, Reading, and Spelling metrics
 
-1. Word recognition accuracy: The ability to accurately identify and pronounce words. People with dyslexia may have difficulty with word recognition, which can slow reading and poor reading comprehension.
+* Word recognition accuracy: The ability to accurately identify and pronounce words. People with dyslexia may have difficulty with word recognition, which can slow reading and poor reading comprehension.
 
-2. Reading fluency: This is the ability to read smoothly and effortlessly. People with dyslexia may have difficulty with reading fluency, which can make it difficult to read aloud or to read for extended periods of time.
+* Reading fluency: This is the ability to read smoothly and effortlessly. People with dyslexia may have difficulty with reading fluency, which can make it difficult to read aloud or to read for extended periods of time.
 
-** 2.6.3. Writing and speed ability metrics
+### 2.6.3. Writing and speed ability metrics
 
-1. Writing speed: This is the rate at which a person can write legibly. People with dyslexia may have difficulty with writing speed, which can make it difficult to complete writing tasks in a timely manner.
+* Writing speed: This is the rate at which a person can write legibly. People with dyslexia may have difficulty with writing speed, which can make it difficult to complete writing tasks in a timely manner.
 
-** 2.6.4. Arithmetic and time-managing metrics
+### 2.6.4. Arithmetic and time-managing metrics
 
-1. Number sense: This is the ability to understand and manipulate numbers. People with dyslexia may have difficulty with number sense, which can lead to problems with arithmetic and mathematics.
+* Number sense: This is the ability to understand and manipulate numbers. People with dyslexia may have difficulty with number sense, which can lead to problems with arithmetic and mathematics.
 
-2. Time management: The ability to plan and organize time effectively. People with dyslexia may have difficulty with time management, which can make it difficult to complete tasks on time.
+* Time management: The ability to plan and organize time effectively. People with dyslexia may have difficulty with time management, which can make it difficult to complete tasks on time.
 
-*** 2.6.5. Memory and cognition metrics
+### 2.6.5. Memory and cognition metrics
 
-1. Short-term memory: This is the ability to hold information in one's mind for a short period of time. People with dyslexia may have difficulty with short-term memory, which can make it difficult to remember instructions or to follow a multi-step process.
+* Short-term memory: This is the ability to hold information in one's mind for a short period of time. People with dyslexia may have difficulty with short-term memory, which can make it difficult to remember instructions or to follow a multi-step process.
 
-2. Working memory: This is the ability to hold information in one's mind while simultaneously performing other tasks. People with dyslexia may have difficulty with working memory, which can make it difficult to follow directions or to learn new information.
+* Working memory: This is the ability to hold information in one's mind while simultaneously performing other tasks. People with dyslexia may have difficulty with working memory, which can make it difficult to follow directions or to learn new information.
 
-3. Processing speed: This is the speed at which a person can process information. People with dyslexia may have a slower processing speed than average, which can make it difficult to keep up with classroom instruction or to complete tasks quickly.
 
-*** 2.6.6. Behavior, health, development, and personality Metrics
+* Processing speed: This is the speed at which a person can process information. People with dyslexia may have a slower processing speed than average, which can make it difficult to keep up with classroom instruction or to complete tasks quickly.
 
-1. Self-esteem: People with dyslexia may have low self-esteem due to their struggles with reading and writing.
+### 2.6.6. Behavior, health, development, and personality Metrics
 
-2. Anxiety: People with dyslexia may experience anxiety related to schoolwork or social situations.
+* Self-esteem: People with dyslexia may have low self-esteem due to their struggles with reading and writing.
 
-3. Motivation: People with dyslexia may have difficulty staying motivated in school due to their learning challenges.
+* Anxiety: People with dyslexia may experience anxiety related to schoolwork or social situations.
 
-6. Social skills: People with dyslexia may have difficulty with social skills due to their struggles with reading and communication.
+* Motivation: People with dyslexia may have difficulty staying motivated in school due to their learning challenges.
 
-***2.6.7. General characteristic metrics
+* Social skills: People with dyslexia may have difficulty with social skills due to their struggles with reading and communication.
 
-1. Intelligence: People with dyslexia are typical of average or above-average intelligence.
+### 2.6.7. General characteristic metrics
 
-2. Creativity: People with dyslexia may have strengths in creativity and problem-solving.
+* Intelligence: People with dyslexia are typical of average or above-average intelligence.
 
-3. Resilience: People with dyslexia often develop resilience and perseverance due to their challenges.
+* Creativity: People with dyslexia may have strengths in creativity and problem-solving.
 
-* 3. Diagnosis of Dyslexia from a health perspective
+* Resilience: People with dyslexia often develop resilience and perseverance due to their challenges.
+
+
+<img width="358" alt="Resim1" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/558bde8b-57df-4128-b4f1-b794ccefb14a">
+
+# 3. Diagnosis of Dyslexia from a health perspective
 Firstly, to summarize, Dyslexia is a condition that makes it hard for people to read and understand written words. It affects how quickly and accurately they can decode letters into sounds and words. People who are dyslexic may have difficulty decoding speech, recognizing and manipulating basic language sounds, retaining language, and learning letter sounds.
 
 Dyslexia is a brain disorder caused by genetics. People with dyslexia have abnormalities in their brains. The brain is split into two sections: the left part deals with language, and numbers, while the right part handles spatial reasoning [7]. Dyslexia is caused by damage to the left side of dyslexiabrain's language center, which results in difficulties with reading, writing, and spelling [8].
@@ -116,23 +119,23 @@ A dyslexic person has differences in how the brain works and how electrical acti
 Every individual (child or adult) who doubts subjects such as reading, math problems, and focusing should receive an assessment. This assessment is usually carried out in schools, higher education institutions, and psychological counseling. The evaluation should include a comprehensive measurement of reading, spelling, and arithmetic skills. As recent research in the field has shown, an intelligence test or IQ score is not required.
 The diagnosis of dyslexia is made by evaluating the child's reading, writing, and pronunciation skills. A speech and language therapist or a special education teacher usually makes the diagnosis. There are several criteria for the diagnosis of dyslexia:
 
-1. Assessment of potential familial problems, intelligence level, language ability, word
+* Assessment of potential familial problems, intelligence level, language ability, word
 
-2. Recognition, speaking
+* Recognition, speaking
 
-3. Assessment of language skills
+* Assessment of language skills
 
-4. Recognise and understand words
+* Recognise and understand words
 
-5. Assessment of speech and reading language skills
+* Assessment of speech and reading language skills
 
-6. Reading Literacy
+* Reading Literacy
 
-7. Vocabulary assessment
+* Vocabulary assessment
 
-8. Assessing the ability to understand and read new and unfamiliar words
+* Assessing the ability to understand and read new and unfamiliar words
 
-9. To assess the functioning of a person's brain in terms of phonology (pronunciation)
+* To assess the functioning of a person's brain in terms of phonology (pronunciation)
 
 Diagnosis can be facilitated by comparing the results with the survey and test results. If family members also have dyslexia, the suspicion of dyslexia increases. At the same time, the indicators used to diagnose developmental dyslexia involve a range of language challenges. — i.e., accuracy in word recognition and difficulties in fluent speech, poor spelling, and solving abilities — the main focus of research into the pathophysiology of the disorder is on the impact of the language processes. The best-known theories about the workings of auditory speech are:
 
@@ -140,64 +143,64 @@ Diagnosis can be facilitated by comparing the results with the survey and test r
 
 2. The dual difficulty theory, explores difficulties in sounding out words and naming objects quickly.
 
-** 3.1. Electroencephalogram (EEG)
+## 3.1. Electroencephalogram (EEG)
 
 An electroencephalogram (EEG) can detect dyslexia by describing the electrical signals in the brain. These signals are collected through metal electrodes placed on the scalp. EEG measurements can be compared with other techniques like functional magnetic resonance imaging (fMRI) [9]. EEG is a safe and easy-to-use test. The test produces a signal that can be sorted into five categories:
 
-1. delta (δ)
+* delta (δ)
 
-2. theta (θ)
+* theta (θ)
 
-3. alpha (α)
+* alpha (α)
 
-4. beta (β) and 
+* beta (β) and 
 
-5. gamma (γ) bands.
+* gamma (γ) bands.
 
 The frequency range bands are displayed in Table 1. Currently, in neuroscience and cognitive studies, EGG is widely used as the most effective aid to diagnose and assist in the analysis, observation, and comprehension of the human brain's internal processes.
 
-* 4. Treatment of Dyslexia from a health perspective
+# 4. Treatment of Dyslexia from a health perspective
 
 In treating Dyslexia, it is necessary to identify the disorder at the very beginning, determine the symptoms of the child's symptoms, and take a path according to the signs. The treatment to be performed depends on the severity of Dyslexia and psychological symptoms or simultaneous disorders. Drug therapy is not helpful for Dyslexia. But if a dyslexic patient has attention deficit hyperactivity disorder (ADHD), medication for ADHD can also improve their ability to learn inside and outside of school.
 
-** 4.1. Dyslexia treatment methods
+## 4.1. Dyslexia treatment methods
 The model for Dyslexia includes two causal and two symptomatic levels that overlap over time. Certain techniques and approaches employed to manage Dyslexia comprise:
 
-*** 4.1.1. To propagate reading features
+### 4.1.1. To propagate reading features
 
-1. Change the temperature and color of the text
+* Change the temperature and color of the text
 
-2. Adjust line spacing
+* Adjust line spacing
 
-3. Place highlights and text components
+* Place highlights and text components
 
-4. Text-to-speech reading
+* Text-to-speech reading
 
-5. Word guess
+* Word guess
 
-6. Vocabulary development
+* Vocabulary development
 
-*** 4.1.2. To propagate writing features
+### 4.1.2. To propagate writing features
 
-1. Spell check and grammar check
+* Spell check and grammar check
 
-2. Word guess
+* Word guess
 
-3. Vocabulary development
+* Vocabulary development
 
-4. Writing style improvement
+* Writing style improvement
 
-*** 4.1.3. To improve pronunciation skills
+### 4.1.3. To improve pronunciation skills
 
-1. Read aloud
+* Read aloud
 
-2. Pronunciation record
+* Pronunciation record
 
-3. Feedback
+* Feedback
 
-** 4.2. Other Methods that Are Effective in the Treatment of Dyslexia
+## 4.2. Other Methods that Are Effective in the Treatment of Dyslexia
 
-*** 4.2.1. The Orton-Gillingham Method in the Treatment of Dyslexia
+### 4.2.1. The Orton-Gillingham Method in the Treatment of Dyslexia
 
 Samuel Ortan realized in his study that neurological problems that exist in people cause people to confuse letters and create reading problems [10]. Deciphering reading, writing, and speaking as language teaching, Orton has designed an instructional method to establish a connection between symbols and sounds used in colloquial language [11]. In this method, visual, auditory, and dynamic stimuli are put to work simultaneously. In addition to voicing and visually presenting words in teaching, analyzing each sound contained in the phrase individually tracking the spelling directions of letters with fingers can be expressed as one of the program's main features.
 
@@ -218,7 +221,7 @@ The Orton-Gillingham Method Example:
 
 7. The words in the book, determined under the teacher's guidance, are read to the student.
 
-*** 4.2.2. The Fernald Method in the Treatment of Dyslexia
+### 4.2.2. The Fernald Method in the Treatment of Dyslexia
 
 The development of this method by Grace Maxwell Fernald is a method for children with dyslexic and excessive reading difficulties, where visual, auditory, mobile, and tactile senses are put to work, which differs from other multisensory methods in terms of teaching words as a whole [12]. The Fernald method, which is incredibly successful by students over the age of 8, helps the child recognize the letters and words necessary for learning to perform reading activities, as well as helps to eliminate inversion errors and symbol confusion during reading over time [13]. This method can be applied in developing reading and writing activities and other courses where students' interest is concentrated [14].
 
@@ -232,12 +235,13 @@ The Fernald Method consists of 4 steps:
 
 4. In this last step, the child looks at the printed words, repeats them, and can write the comment without looking at the word. He can learn new words from similar terms. The student has now reached a level where he can develop himself.
 
-*** 4.2.3. The Warnke Method in the Treatment of Dyslexia
+### 4.2.3. The Warnke Method in the Treatment of Dyslexia
 
 Recognizing the signs of developmental dyslexia has been the main focus of clinical research. The analysis of patient data has helped improve the diagnosis of specific learning problems. This has resulted in the creation of a dependable diagnostic method and useful tools [15]. Creating a comprehensive system to aid and examine kids with developmental Dyslexia has become a significant focus [16].
 
 The technique intends to improve the processing of auditory and visual signals in the central nervous system. It focuses on training the coordination of auditory-motor timing, maintaining balance automatically, and reacting to sound stimuli. These skills are crucial for reading and writing.
-** 4.3. The Brain-Boy Universal Professional (BUMP) Device
+
+## 4.3. The Brain-Boy Universal Professional (BUMP) Device
 
 Brain-Boy Universal Professional (BUMP) is a tool for testing and improving a child's hearing and vision. It offers activities that children can complete wearing headphones. Based on the findings from the initial assessment, we propose developing a tailored program to meet the child's individual needs and abilities.
 
@@ -261,57 +265,67 @@ Central auditory and visual processing can be evaluated through Warnke's method 
 
 8. The Long-Boy game
 
-* 5. Algorithms and techniques used in diagnostic applications in dyslexia
+# 5. Algorithms and techniques used in diagnostic applications in dyslexia
 
 Many computer applications have been developed to diagnose dyslexia, which has dramatically helped diagnose this disease.
 
-** 5.1. Dyslexia Diagnosis and Classification System
+## 5.1. Dyslexia Diagnosis and Classification System
 
 Research was done in Malaysia, a relatively young nation, with a population of 31.66 million in 2016. 4-10% of students have been found to have signs and symptoms of dyslexia. The University of Malaysia has developed a machine-learning classification algorithm that helps diagnose dyslexia at an early age. They compiled data from 857 primary school students [18].
 
-*** 5.1.1. The Algorithm
+### 5.1.1. The Algorithm
 
 The classification algorithm analyzes the input data and generates an output. As a supervised task, classification needs a predefined target for each sample. The aim is for the algorithm to learn enough to predict and score as closely as possible.
 
 kNN (K Nearest Neighbors Classifier) algorithm was chosen for better accuracy for this particular data, and supervised learning was used. kNN classifier is best suited for binary classification [19]. There are three categories of machine learning for classification:
 
-1. Statistical pattern and recognition [20]
+* Statistical pattern and recognition [20]
 
-2. Machine learning techniques for induction of decision trees or production rules [21][22]
+* Machine learning techniques for induction of decision trees or production rules [21][22]
 
-3. Connectionist [23]
+* Connectionist [23]
 
 Python programming language is selected as a tool since it has built-in machine learning algorithms and is open source.
 
 Scikit-learn provides algorithms for machine learning tasks, including classification, regression, dimensionality reduction, and clustering [18]. It also includes modules for feature extraction, data processing, and model evaluation.  The user interface of the system is designed using the TKinter graphical user interface in Python.
 
-** 5.2. Mobile Application to Support Dyslexia Diagnostic and Reading Practice
+## 5.2. Mobile Application to Support Dyslexia Diagnostic and Reading Practice
 
 The main objective of this thesis is to present an application developed to provide dyslexic users with reading exercises to improve their diction of words in the Portuguese language and, on the other hand, as a tool to support health professionals in diagnosing potential cases of dyslexia. Therefore, it can check whether the user's reading follows a predefined set of disadvantages dyslexics commonly face when reading Portuguese. The verification of the developed tool regards its assertiveness, sound interference, and use with dyslexic people [24].
 
 This application can randomly generate one word at a time for the user to read. The application verifies if the word spoken corresponds to the word presented. A new word is given after five trials if the response is the opposite.
 
+<img width="457" alt="Resim2" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/a4b13dec-8004-49e8-aae4-2d3c14b6febf">
+
+
 The application was developed using a prototyping-based methodology, within which each step was reviewed and incremented. It was initially designed for Android mobile devices, using Android SDK (Software Development Kit) and Java and applying the Nuance voice recognition tool Dragon Mobile SDK (Software Development Kit).
 
-** 5.3. New Method to Diagnosis of Dyslexia Using 1D-CNN (1 Dimensional Convolution Neural Network)
+## 5.3. New Method to Diagnosis of Dyslexia Using 1D-CNN (1 Dimensional Convolution Neural Network)
 
 Electrooculogram (EOG) is one of the methods used to detect eye movements. This study proposed a new method for diagnosing dyslexia. EOG signals were recorded while healthy and dyslexic individuals were reading four different texts prepared in the same font and four different font sizes. Recorded EOG signals were classified using a 1D Convolutional Neural Network for classification [25].
 
-* 6. Software Applications For Dyslexia Treatment
+# 6. Software Applications For Dyslexia Treatment
 
 In the world of mobile applications, developers design various mobile apps to diagnose learning difficulties in children. Furthermore, technological solutions such as mobile devices and artificial intelligence-based assistants have garnered significant interest in addressing these children's educational and learning needs. This review focuses on using artificial intelligence to diagnose individuals with dyslexia, enabling their educational progress through interactive games that cater to their specific needs and the design principles of applications specially crafted for children.
 
 A study of 114 children aged 4 to 7 years provided evidence that children can learn from mobile apps. However, to maintain their interest, these apps should be developed with fresh content, reduced wait times, engaging activities, incentives, goals, and parental involvement [26].
 
-** 6.1. Machine Learning for the Identification of Dyslexic Individuals
+## 6.1. Machine Learning for the Identification of Dyslexic Individuals
 
 Cognifit developed games for testing dyslexic individuals, as shown in [27, Figure 3] and [28, Figure 4].  Children's accuracy is determined based on their in-game actions. Additionally, these games aim to enhance the areas where children may have deficiencies.
 
-** 6.2. Educational Games for Dyslexic Individuals
+<img width="446" alt="Resim3" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/fb585787-493b-4d20-9a18-7bdfc4027fbf">
+
+<img width="452" alt="Resim4" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/344a06e6-8e72-49c8-94c4-653fba62a7db">
+
+
+
+
+## 6.2. Educational Games for Dyslexic Individuals
 
 Developers design educational games to support the learning processes of dyslexic individuals, aiming to motivate and capture their attention. These games, in particular, should possess the ability to provide customized content for children's education and make the learning process enjoyable. To address the learning needs of dyslexic children, we recommend proposing a software development process model as a solution for creating educational applications. Such models should embrace a user-centered approach, considering the involvement of various stakeholders like teachers, students, psychologists, software engineers, and more [29]. Research indicates that developing educational applications requires different perspectives from stakeholders such as teachers, psychologists, programmers, students, and IT analysts. [30]. Thus, it is crucial to have a software engineering process that integrates analysis, design, development, evaluation, and more.
 
-** 6.3. Artificial Intelligence-Based Assistants
+## 6.3. Artificial Intelligence-Based Assistants
 
 Artificial intelligence-based assistants aim to provide personalized learning experiences for dyslexic students. These assistants utilize various data sources to determine strategies and tools tailored to the needs and learning styles of dyslexic students. Student surveys, clinical analyses, and other data sources are fundamental in operating artificial intelligence modules. These studies aim to assess the performance and effectiveness of AI-based assistants.
 
@@ -319,86 +333,167 @@ According to a project, artificial intelligence and virtual reality were used to
 
 When examining the results presented in Table 2 [31, Table 2], we can observe that the top three models with the best performance are SVM Linear with a score of 0.9761, SVM RBF with a score of 0.9633, and kNN with a score of 0.9538 when K=7. On the other hand, the model with the lowest score is again SVM RBF with a score of 0.7246. When evaluating the results, it is evident that the same models yield different scores. As a result, factors such as the threshold value, input type, and data consistency may contribute to different predictions from the same model (SVM RBF). Further analysis is required to determine the precise factors influencing the best results.
 
-** 6.4. Design of Customized Educational Applications
+![Resim5](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/a83bdefc-c315-4a84-92f2-4a1bb13d6827)
+
+
+## 6.4. Design of Customized Educational Applications
 
 The design of customized educational applications for children facing learning difficulties like dyslexia demands a user-centered approach. People should understand that the level of interest does not solely revolve around entertainment and games; instead, it should be based on the learning perspective in interactive educational aesthetics tailored to a specific age group. Such an environment aims to capture children's attention towards the design of cognitive applications based on their abilities, needs, and learning ease [32]. Application design should align with the age and skills of children and the objectives of the application. User-centered design, especially regarding the user interface design for any cognitive application targeting disabled children, is a fundamental aspect of Human-Computer Interaction (HCI) [33]. The application interface should be user-friendly, focusing on user satisfaction and ease of use.
 
 Research has shown that there are various multimedia cognitive learning applications previously designed. [34, Table 3] presents the main components, frameworks, and algorithms used in these applications for dyslexic children. This table lists the components used in various applications [35].
 
+<img width="452" alt="Resim6" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/40c59351-b93b-4062-b58d-36419326563d">
+
+
 According to research, applications emphasize content and educational software over user interface design. If the flow of the designed application is user-friendly and motivates the user to interact with the system enjoyably for cognitive learning, learning outcomes can be improved [36].
 
-** 6.5. Example of Applications
+## 6.5. Example of Applications
 
-*** 6.5.1. Dyslexia Quiz
+### 6.5.1. Dyslexia Quiz
 
 
 The software application facilitates a comprehensive understanding of the impact of dyslexia on children aged 5-11 in an engaging manner. It proves exceptionally advantageous for parents and educators seeking insights into the experiences of children with dyslexia. The 4-minute test incorporated within the application encompasses 50 potential symptoms of dyslexia. The application effectively illustrates the ramifications of dyslexia on a child's performance in reading, writing, memory tests, and planning. These activities help children discover how many symptoms of dyslexia they have. [37, Figure 5] displays the interfaces of the Dyslexia Quiz application.
 
-*** 6.5.2. Reversals For Dyslexia
+<img width="341" alt="Resim7" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/4341d19a-f18b-47c9-a6cf-b5b4a5846354">
+
+<img width="343" alt="Resim8" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/467c4fce-3411-4352-aaeb-60e15c4bf53e">
+
+
+
+
+### 6.5.2. Reversals For Dyslexia
 
 It is an application that includes activities based on preventing confusion of letters such as b-d, p-d-b, and numbers 6-9, which are common symptoms of dyslexia, and reducing these problems. Within the application, users can choose between letters or numbers and engage in activities where they can flip them vertically or horizontally. [38, Figure 6] displays the interfaces of the Reversals For Dyslexia application.
 
-*** 6.5.3. Smartex Akıllı Alıştırmalıklar (EN: Smartex Smart Exercises)
+<img width="282" alt="Resim9" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/8385bd2e-41a4-4c6f-a2cd-9cff3a97c85a">
+<img width="263" alt="Resim10" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/91669d17-a7fb-4657-bdf0-c2458db595c9">
+<img width="280" alt="Resim11" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/c4b61f47-6878-442a-8506-b321e8112c85">
+
+
+
+### 6.5.3. Smartex Akıllı Alıştırmalıklar (EN: Smartex Smart Exercises)
 
 Developers created the application to address neurological issues such as dyslexia, dysgraphia, dyscalculia, and speech-language disorders. It incorporates activities such as letter matching, picture matching, word puzzles, and auditory puzzles, allowing users to listen, comprehend, and match. The application aims to address the challenges faced by children with this type of neurological disease through games, which are tailored based on the child's performance. The application is ad-free and free. Gains provided by the application:
 
-1. Development of Phonological Awareness Skills
+   * Development of Phonological Awareness Skills
 
-2. Development of Attention and Focus Skills
+   * Development of Attention and Focus Skills
 
-3. Development of Visual Perception Skills
+   * Development of Visual Perception Skills
 
-4. Development of Reading and Writing Skills
+   * Development of Reading and Writing Skills
 
-5. Development of Auditory Perception Skills
+   * Development of Auditory Perception Skills
 
-6. Development of Optical Discrimination Skills
+   * Development of Optical Discrimination Skills
 
-7. Development of Mathematics Skills
+   * Development of Mathematics Skills
 
-8. Development of Articulation Skills
+   * Development of Articulation Skills
 
-9. Development of Language and Speech Skills
+   * Development of Language and Speech Skills
 
-10. Development of Memory Skills
+   * Development of Memory Skills
 
 Smartex Smart Exercises application interfaces are given [39, Figure 7].
 
-*** 6.5.4. Dyslexia AI
+![Resim12](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/1a8683ad-fcd5-40aa-bb68-d74c95df4b1d)
+
+![Resim13](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/57b8d13f-86b1-4c1d-94d5-8451e4284b3a)
+
+![Resim14](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/a9426023-5f6b-493f-8efb-6c377635956d)
+
+![Resim15](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/ed545724-1bfa-4061-937f-14e0b62eef68)
+
+![Resim16](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/cb3c03dd-f9d0-4a8c-b408-27afa4dd1c16)
+
+
+
+### 6.5.4. Dyslexia AI
 
 The application's design aims to enhance the reading and spelling skills of children with dyslexia. The application puts children to the test with unique games. These games include features such as categorizing words according to their phonetics, making sounds of words, and artificial intelligence-supported voice recognition, and the rewards won from the game are displayed with augmented reality. [40, Figure 8] illustrates the interfaces of the Dyslexia AI application.
 
-*** 6.5.5. Auto Train Brain
+<img width="195" alt="Resim17" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/4a68f94c-c103-45f5-a0ad-f5ed045f5991">
+
+<img width="201" alt="Resim18" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/72b223f7-a4ea-4c13-8726-0fd0d03b5232">
+
+<img width="198" alt="Resim19" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/aedfdd2a-f158-423b-88e1-e426053f7770">
+
+
+### 6.5.5. Auto Train Brain
 
 The first software was the dyslexia application called AutoTrainBrain, developed by Günet Eroğlu, a PhD student at Sabancı University. Believers argue that using this software increases children's reading speed and reduces the likelihood of errors. AutoTrainBrainde completed the testing process with 100 individuals and received support from TÜBİTAK. The statement mentions that the annual subscription fee is $250. [41, Figure 9] displays the Auto Train Brain application interfaces.
 
-*** 6.5.6. Read&Write Gold
+![Resim20](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/db809a87-ed40-43ad-bf7c-bf25db963430)
+
+![Resim21](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/d1ed522c-3104-46c6-8ba3-3e3ec3997a47)
+
+![Resim22](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/17440d75-832e-43b1-a94a-9a22643deddd)
+
+![Resim23](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/ed97c312-4c1a-4ccb-a269-bc5c763b008d)
+
+
+
+
+
+### 6.5.6. Read&Write Gold
 
 Texthelp developed Read&Write Gold, an easy-to-use software that users can access from a computer or phone. It attempts to alleviate dyslexia and other learning disabilities by reading text typed on the screen or any text aloud. It increases the individual's self-confidence by reading bold or double-colored areas aloud with the add-ons available in the application. If we count the features it includes, these are Listening to Speech by Reading Text, Guessing/Filling in Words, and Translating Words. It is a type of software that is easy to install and start using. [42, Figure 10] illustrates the interfaces of the Read&Write Gold application.
 
-*** 6.5.7. Speechify
+<img width="326" alt="Resim24" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/dbe7e93d-fc3d-4025-883b-01913936f6d3">
+
+<img width="345" alt="REsim25" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/c5cd13c5-d0b6-4781-bbda-b29f2f2e9675">
+
+
+
+
+### 6.5.7. Speechify
 
 It is a software application that can help people with dyslexia and others with ADHD, autism, and other learning disabilities. Through the translation of text into speech and the highlighting of text, the application enhances the perception of letter sounds. It promotes focused attention on words, thereby facilitating improved fluent reading. The incorporated software enables enhanced text comprehension, fostering an increased interest in reading. This software application, compatible with most browsers, is accessible and usable at no cost. [43, Figure 11] displays the interfaces of the Speechify application.
 
+![Resim26](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/5677b828-76cd-451f-9630-b1981cba9c16)
 
-*** 6.5.8. Dyslexia Quest
+![Resim27](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/89f2a3f7-49e4-41d9-85db-c80b5ddb74ba)
+
+
+
+
+
+### 6.5.8. Dyslexia Quest
 
 This application, which targets children between the ages of 5-11, helps overcome dyslexia with game-based tests. Developed at the Bristol Dyslexia Center, the software is accessible via the browser without downloading. Under adult supervision, it completes a game called Elimination Yeti Mountain within 20 minutes, without children realizing they are in a test, thus determining whether the child is at risk of dyslexia. In [44, Figure 12], the Dyslexia Quest application displays its interfaces.
 
-*** 6.5.9. Yazı Sihirbazı (EN: The Writing Wizard)
+![Resim28](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/a7dccf7f-533e-4be9-83aa-5ba1d64bc67a)
+
+![Resim29](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/9a4f3114-4e1c-4e4a-952f-83d0cb8ac9c4)
+
+
+
+### 6.5.9. Yazı Sihirbazı (EN: The Writing Wizard)
 
 The software application facilitates writing style editing and enhances writing speed by passing over letters, words, or sentences with one's finger. This application is free for download on Google Play for ages 5-11. [45, Figure 13] illustrates the interfaces of the Yazı Sihirbazı application.
 
-*** 6.5.10. Simplex Spelling Light 
+![Resim30](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/2a5ece80-7e1c-4d0f-92f1-b18266aa179d)
+
+![Resim31](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/5174019e-caf2-47f2-ad8d-7b9fb2469480)
+
+
+### 6.5.10. Simplex Spelling Light 
 
 Designed to enhance writing and reading skills in a fun and interactive way, it utilizes 'Reverse Phonics'. The prevention of word memorization in over 1000 languages, coupled with the facilitation of fluent speech through spelling and repetition with provided clues, comprises vital features of this application. A success message is displayed upon the correct pronunciation of a word, encouraging users to attempt to find the correct word with hints. This software application, exclusively available on IOS, is downloadable and usable at $4.99. [46, Figure 14] displays the interfaces of the Simplex Spelling Light application.
 
-* 7. Conclusion
+<img width="309" alt="Resim32" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/7cbd7c6e-f901-41b2-90a8-3b321ffb4783">
+
+<img width="311" alt="Resim33" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/35af5fd9-c307-4f42-ae32-c4c40db2f789">
+
+
+
+# 7. Conclusion
 
 The study examined the effects of dyslexia on children in general and the diagnosis and treatment of dyslexia. Researchers have examined which software tools are typically used to diagnose and treat dyslexia. The study describes the diagnostic and treatment aspects of dyslexia in two different areas: health and software. Researchers examined the methods used to diagnose and treat children with dyslexia and standard techniques. Researchers examined the software used to diagnose and treat dyslexia and the projects that have been developed to date. Researchers have conducted many studies on dyslexia in children. These reviews have helped us learn more about the disorder in both software and healthcare, and our work has helped you better understand what dyslexia means.
 
 
-* Reference
+# Reference
 
 [1] Shaywitz, S. E. (1998). Dyslexia. New England Journal of Medicine, 338(5), 307–312. doi:10.1056/nejm199801293380507
 
