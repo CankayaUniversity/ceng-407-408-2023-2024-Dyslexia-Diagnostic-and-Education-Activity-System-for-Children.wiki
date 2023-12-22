@@ -7,5 +7,6 @@ Welcome to the ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity
 # Literature Review
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/wiki/Literature-Review)
 # Software Requirements Specification
+* [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/wiki/Software-Requirements-Specification)
 # Software Design Description
 # 
