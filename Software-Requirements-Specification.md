@@ -107,8 +107,131 @@ The system should be designed and operated ethically, considering the well-being
 
 <img width="386" alt="Login" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/126468592/f01ee9aa-9da0-4ad9-8986-7adae18fe81a">
 
+| **Attribute**       | **Details** |
+|---------------------|-------------|
+| Use Case Number     | UC-1        |
+| Use Case Name       | Login Page  |
+| Actor               | Actor, Database |
+| Description         | The user logs into the application using their email and password. The user is redirected to the Forgot Password page if the password entered is incorrect. If the user is not registered, they are prompted to go to the Register page. |
+| Precondition        | The user must have the application open and be on the login page. |
+| Scenario            | The user opens the application and is presented with a login page. They enter their email and password. If the login attempt fails, they can reset their password. If they are a new user, to register. |
+| Postcondition       | The user successfully logs into the application and is directed to the Main Page, begins the password reset process, or is directed to the registration page. |
+| Exceptions          | Possible exceptions include entering an incorrect password, a failed login attempt due to a system error, or trying to log in with an email that is not registered. |
+| Related Use Cases   | UC-2, UC-3  |
 
 
+| **Attribute**       | **Details** |
+|---------------------|-------------|
+| Use Case Number     | UC-2        |
+| Use Case Name       | Register    |
+| Actor               | User, Database |
+| Description         | The user goes through the registration process to create a new account, which includes providing personal details and setting up login credentials. |
+| Precondition        | The user has launched the application and chosen to register a new account. |
+| Scenario            | Upon registering, the user is prompted to enter the necessary information (name, surname, email, password). The information is submitted to the application for account creation. |
+| Postcondition       | If the registration is successful, the user is taken to the Login Page. |
+| Exceptions          | The registration process might only be successful if the user provides valid details, an account with the provided email already exists, or if there is an error during the registration process. |
+| Related Use Cases   | UC-1         |
+
+
+| **Attribute**       | **Details** |
+|---------------------|-------------|
+| Use Case Number     | UC-3        |
+| Use Case Name       | Forgot Password |
+| Actor               | User, Database |
+| Description         | The user initiates a password reset process to regain access to their account. |
+| Precondition        | The user must be on the Login page and have already tried to log in or selected the "Forgot Password" option directly. |
+| Scenario            | The user selects "Forgot Password", inputs their email address, and follows the steps, typically including receiving a password reset link via email, creating a new password and confirming the change. |
+| Postcondition       | The user has successfully reset their password and is automatically redirected to the Login page. |
+| Exceptions          | Potential exceptions include the system not recognizing the email address, the user being unable to access their email account; alternatively, a system error prevents the password reset process from being completed successfully. |
+| Related Use Cases   | UC-1         |
+
+### 4.1.3. Main Page Use Case 
+
+<img width="386" alt="Main page" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/126468592/70d56786-e482-4cf2-a26b-0335c51a6e4d">
+
+
+| **Attribute**       | **Details** |
+|---------------------|-------------|
+| Use Case Number     | UC-4        |
+| Use Case Name       | Main Page   |
+| Actor               | User, System |
+| Description         | The user views the application's main page to access the profile, diagnosis, and games. The user accesses the Main Page to navigate to Profile, Diagnosis, or Educational Games. |
+| Precondition        | The user must be logged in to access the Main Page. |
+| Scenario            | After the user logs in, the user is presented with the Main Page. User can choose to view their profile, access the diagnostic tool, or select educational games designed to help with dyslexia. The selected page is displayed. |
+| Postcondition       | The user successfully navigates to one of the three options and is engaged with the selected functionality. |
+| Exceptions          | Errors may occur if the user is not logged in or if a system error prevents the Main Page from displaying correctly. Additionally, an error will prompt if the user attempts to access the diagnostic tool or educational games without proper permissions. |
+| Related Use Cases   | UC-5, UC-6, UC-7 |
+
+
+| **Attribute**       | **Details** |
+|---------------------|-------------|
+| Use Case Number     | UC-5        |
+| Use Case Name       | View Profile |
+| Actor               | User, Database |
+| Description         | The user can view their profile within the application. This typically includes personal information, diagnostic results, and other relevant data stored in the profile. |
+| Precondition        | The user must be logged into the application and located on the Main Page. |
+| Scenario            | The user selects "View Profile". Retrieves and displays the system's profile information. |
+| Postcondition       | The user's profile information is readable and presented to him/her orderly. |
+| Exceptions          | Warn when profile information cannot be accessed or there is an error retrieving profile data from the database. |
+| Related Use Cases   | UC-4 |
+
+
+| **Attribute**       | **Details** |
+|---------------------|-------------|
+| Use Case Number     | UC-6        |
+| Use Case Name       | View Diagnosis |
+| Actor               | User, System |
+| Description         | It directs the user to the main diagnostic page within the application, making it easier to access diagnostic information. The diagnostic page can provide preliminary diagnostic results, historical data, and recommendations based on the user's specific preliminary diagnosis of dyslexia. |
+| Precondition        | The user must be logged in and present on the application's Main Page. |
+| Scenario            | The user selects the "Preliminary diagnosis" option on the Home Page. The system directs them to the main diagnosis page, where they can see detailed information about the dyslexia diagnosis and start testing. |
+| Postcondition       | The user is redirected to the diagnostic page, where he can interact with the diagnostic information, better understand his condition, and access relevant functionalities or recommendations provided by the application. |
+| Exceptions          | If there is a problem navigating the system or the diagnostic page fails to load, it will issue an error to try again. |
+| Related Use Cases   | UC-4 |
+
+
+| **Attribute**       | **Details** |
+|---------------------|-------------|
+| Use Case Number     | UC-7        |
+| Use Case Name       | View Educational Games |
+| Actor               | User |
+| Description         | Allows users to access the application's Educational Games from the Home Page. It is the first stage in the process of a user navigating games designed to help dyslexia. |
+| Precondition        | The user must be logged in and present on the application's Main Page. |
+| Scenario            | The user clicks on "View Educational Game" on the Home Page. The system directs the user to the Educational Games Home page. |
+| Postcondition       | The user enters the Educational Game section and can browse, select, and interact with the available games. |
+| Exceptions          | The Educational Games section cannot be accessed due to system problems or an error when loading game content. |
+| Related Use Cases   | UC-4 |
+
+### 4.1.4. Diagnosis Page Use Case 
+
+<img width="305" alt="DiagnosisPage" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/126468592/675287c4-930c-4c61-836b-7b83559e549d">
+
+| **Attribute**       | **Details** |
+|---------------------|-------------|
+| Use Case Number     | UC-8        |
+| Use Case Name       | Diagnosis Page |
+| Actor               | Actor |
+| Description         | The user uses the main page to access the diagnosis page. The user can access the diagnosis and security information page on the diagnosis page. The user clicks "Start Diagnosis" and then plays the first Diagnosis game. After completing each game, the user's average accuracy is calculated and displayed. |
+| Precondition        | The user must be logged in to access the Main Page. |
+| Scenario            | The user navigates to the diagnosis page from the main page. The diagnosis page displays information about the user's diagnosis. The user navigates to the diagnosis and security information page. The diagnosis and security information page is displayed. The user starts the first game. The game is launched. The game is completed. Accuracy is calculated and displayed. |
+| Postcondition       | The user receives their total average accuracy after completing all games and can navigate back to the Main Page. |
+| Exceptions          | If a game is not completed or there is an error in displaying accuracy, the user may not receive the total average accuracy. |
+| Related Use Cases   | Main Page, Letter Matching Game, Navigation Skills Game, Symmetry Game |
+
+
+
+#### 4.1.4.1. Letter Matching Game Use Case
+
+#### 4.1.4.2. Navigation Skills Game Use Case
+
+#### 4.1.4.3. Symmetry Game Use Case
+
+### 4.1.5. Educational Game Use Case
+
+#### 4.1.5.1. Play Game Use Case
+
+##### 4.1.5.1.1. Picture Matching Use Case 
+
+### 4.1.6. Admin Use Case
 
 
 
