@@ -213,25 +213,201 @@ The system should be designed and operated ethically, considering the well-being
 | Description         | The user uses the main page to access the diagnosis page. The user can access the diagnosis and security information page on the diagnosis page. The user clicks "Start Diagnosis" and then plays the first Diagnosis game. After completing each game, the user's average accuracy is calculated and displayed. |
 | Precondition        | The user must be logged in to access the Main Page. |
 | Scenario            | The user navigates to the diagnosis page from the main page. The diagnosis page displays information about the user's diagnosis. The user navigates to the diagnosis and security information page. The diagnosis and security information page is displayed. The user starts the first game. The game is launched. The game is completed. Accuracy is calculated and displayed. |
-| Postcondition       | The user receives their total average accuracy after completing all games and can navigate back to the Main Page. |
+| Postcondition       | The user receives their average accuracy after completing all games and can navigate back to the Main Page. |
 | Exceptions          | If a game is not completed or there is an error in displaying accuracy, the user may not receive the total average accuracy. |
 | Related Use Cases   | Main Page, Letter Matching Game, Navigation Skills Game, Symmetry Game |
 
 
+| **Attribute**       | **Details** |
+|---------------------|-------------|
+| Use Case Number     | UC-9        |
+| Use Case Name       | Diagnosis and Security Information |
+| Actor               | Actor, System, Database |
+| Description         | The User reaches the Diagnostics Page after selecting "View Diagnostics" on the Home Page. This page provides information about the preliminary diagnostic test and data security. It provides a start button to start the test or an exit option to return to the Main Page. |
+| Precondition        | The user must be logged in and access the Main Page. You must have clicked the View Diagnosis button on the Main Page. |
+| Scenario            | The user selects “View Diagnostics”. Show information and options to start or exit the test. |
+| Postcondition       | The user starts the diagnostic test or returns to the Main Page. |
+| Exceptions          | The user may decide not to continue testing. |
+| Related Use Cases   | UC-4, UC-11 |
+
+
+| **Attribute**       | **Details** |
+|---------------------|-------------|
+| Use Case Number     | UC-10       |
+| Use Case Name       | Show Total Accuracy and Information |
+| Actor               | Actor, System, Database |
+| Description         | After completing the third game, the user is automatically directed to the information page, where the overall average accuracy and a preliminary diagnosis based on percentage accuracy are provided. |
+| Precondition        | The user may have completed the Letter Matching game and the test. The user may have completed the first two games (Letter Matching and Navigation Skills) and finished the test. The user may have completed all three games (Letter Matching, Navigation Skills, and Symmetry Game). |
+| Scenario            | The user presses the finish test button. The user is given the Total Accuracy Average and Information. When the user clicks exit, the user returns to the Main menu. |
+| Postcondition       | The user receives the overall average accuracy and preliminary diagnosis with the option to return to the Home Page. |
+| Exceptions          | The user may exit the game before completing the second and third games. |
+| Related Use Cases   | UC-4 |
 
 #### 4.1.4.1. Letter Matching Game Use Case
+<img width="348" alt="letter matching" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/126468592/cce6ea59-3ea8-4010-94f6-491d95f0be08">
 
+| Field             | Description                                                                                                             |
+|-------------------|-------------------------------------------------------------------------------------------------------------------------|
+| Use Case Number   | UC-11                                                                                                                   |
+| Use Case Name     | Letter Matching Game                                                                                                    |
+| Actor             | Actor, System, Database                                                                                                 |
+| Description       | The user enters a game where they are shown a random letter and must choose the correct match from four options. Accuracy is calculated after all game options have been completed. The user can then choose to move on to the next games or view total accuracy average information and exit the Main Page. |
+| Precondition      | The user can start this game “In Diagnosis Page” after completing the diagnosis information stage.                      |
+| Scenario          | 1. The user starts the game. 2. Choose each letter shown and complete the game.                                         |
+| Postcondition     | After completing the game, users can proceed to the next game (Navigation Skills Game) or view detailed accuracy information and return to the Main Page.            |
+| Exceptions        | 1. The user can choose to exit at any time. 2. The user will receive an Error message if a technical issue affects the game. |
+| Related Use Cases | UC-4, UC-10, UC-12                                                                                   |
 #### 4.1.4.2. Navigation Skills Game Use Case
 
+<img width="348" alt="letter matching" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/126468592/1d328359-e1ce-416d-8c73-8ae036920a07">
+
+
+| Field             | Description                                                                                                              |
+|-------------------|--------------------------------------------------------------------------------------------------------------------------|
+| Use Case Number   | UC-12                                                                                                                    |
+| Use Case Name     | Navigation Skills Game                                                                                                   |
+| Actor             | Actor, System, Database                                                                                                  |
+| Description       | The user uses the system to improve navigation skills through a game that tests their ability to follow directions and respond to alerts. |
+| Precondition      | The user must log in to the system and play the Letter Matching game.                                                    |
+| Scenario          | 1. The user starts the test. 2. The system displays alerts based on location. 3. The system shows left/right buttons for selection. 4. The user selects the answer. 5. The system performs an accuracy check. 6. The system calculates true/false and saves accuracy. 7. The user may exit the test or proceed to the next game. |
+| Postcondition     | The user's accuracy is recorded in the system. The user can view their accuracy or proceed to the next game.             |
+| Exceptions        | The User selects the wrong answer; the system fails to record the response; the user exits before completion.            |
+| Related Use Cases | UC-10, UC-13                                                                                                              |
 #### 4.1.4.3. Symmetry Game Use Case
+<img width="313" alt="System environment" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/126468592/d7718b3c-85c6-4743-9f83-22ab7828da8b">
+
+
+| Field             | Description                                                                                                              |
+|-------------------|--------------------------------------------------------------------------------------------------------------------------|
+| Use Case Number   | UC-13                                                                                                                    |
+| Use Case Name     | Symmetry Game                                                                                                            |
+| Actor             | Actor, System, Database                                                                                                  |
+| Description       | The user will try to find the correct symmetrical half to match the picture box provided at the top of the screen in one of the four options below. |
+| Precondition      | The user must log in to the system and play the Letter Matching and Navigation Skills games.                             |
+| Scenario          | 1. Symmetry Game displays a picture box at the top of the screen. 2. Four random image boxes appear at the bottom of the screen. 3. The User selects one of four options. 4. The system checks whether the selected option is the correct symmetrical match. 5. After the game, it directs the user to the total accuracy and information page. |
+| Postcondition     | After completing the game, view detailed accuracy information and return to the Main Page.                               |
+| Exceptions        | The user can choose to exit at any time. The user will receive an Error message if a technical issue affects the game.   |
+| Related Use Cases | UC-4, UC-10                                                                                                               |
 
 ### 4.1.5. Educational Game Use Case
 
+
+| Field             | Description                                                                                                              |
+|-------------------|--------------------------------------------------------------------------------------------------------------------------|
+| Use Case Number   | UC-14                                                                                                                    |
+| Use Case Name     | Educational Game                                                                                                         |
+| Actor             | Actor, System                                                                                                            |
+| Description       | After the child user logs in to the system, he goes to the game section and chooses the game he will play. Before the game starts, an informative window opens, and the user must agree to start the game. |
+| Precondition      | The user must log in to the system and be directed to the home page.                                                     |
+| Scenario          | 1. The user logs into the system. 2. The user clicks on the game box. 3. The user selects a game. 4. The user will be presented with an information page before entering the game. 5. If the user accepts, the system starts the game; if the user rejects it, it returns to the game selection. 6. If the user clicks the exit button, he returns to the home page. |
+| Postcondition     | The user is either playing a game, browsing the game selection, or returning to the home page.                           |
+| Exceptions        | If the user tries to go to the game section without logging in, they will be asked to log in.                            |
+| Related Use Cases | UC-1, UC-14, UC-15                                                                                                       |
+
+| Field             | Description                                                                                                                  |
+|-------------------|------------------------------------------------------------------------------------------------------------------------------|
+| Use Case Number   | UC-15                                                                                                                        |
+| Use Case Name     | Game Information                                                                                                             |
+| Actor             | Actor, System                                                                                                                |
+| Description       | This page explains how to play the selected game, provides rules and objectives, and offers a "Start Game" button to start the game or an "Exit" button to return to the previous page. |
+| Precondition      | The user has gone to the Educational Game section and selected a specific game to explore.                                    |
+| Scenario          | 1. The user selects a game. 2. The Game Information page opens. 3. The user is informed about the instructions and rules of the game. 4. He decides to start playing by clicking the "Start Game" button or to return to the Educational Game list by clicking the "Exit" button. |
+| Postcondition     | The user either starts playing the game or returns to the list of educational games to select a different option.             |
+| Exceptions        | An error occurs if a system failure prevents the Game Information page from displaying correctly or if certain game information is unavailable. |
+| Related Use Cases | UC-14, UC-16                                                                                                                 |
+
 #### 4.1.5.1. Play Game Use Case
-
 ##### 4.1.5.1.1. Picture Matching Use Case 
+<img width="299" alt="Picture" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/126468592/797f647a-fb73-421d-99a3-b330e2357b7e">
 
+
+| Field             | Description                                                                                                              |
+|-------------------|--------------------------------------------------------------------------------------------------------------------------|
+| Use Case Number   | UC-16                                                                                                                    |
+| Use Case Name     | Picture Matching Game                                                                                                    |
+| Actor             | Actor                                                                                                                    |
+| Description       | The User plays a game where they must match a random picture with one of four options presented, aiming to improve memory and recognition skills. |
+| Precondition      | On the educational game page, the user must select the game and press the start button.                                   |
+| Scenario          | 1. Shows a random image to the user. 2. The system displays four random images as possible matches. 3. The system gives the user three wrong rights. If the user chooses three wrong options, the game ends, or the restart button is activated. 4. The user selects the image they believe matches the original. 5. The system checks if it is correct. 6. The game can move on to the next level or exit if the user reaches the correct answers the system determines. |
+| Postcondition     | The user receives feedback on their choice and chooses to continue or exit another game.                                 |
+| Exceptions        | The user may want to quit while in the game or may receive an error while in the game.                                   |
+| Related Use Cases | -                                                                                                                        |
 ### 4.1.6. Admin Use Case
 
+<img width="299" alt="Picture" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/126468592/60e320d9-2c75-4e20-a50e-84b905d8d98c">
 
 
+| Field             | Description                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Use Case Number   | UC-17                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| Use Case Name     | Admin’s Main Page                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| Actor             | Admin, System, Database                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| Description       | This use case encompasses all the activities an Admin can perform on the main page of the system, including content moderation, analytics review, game content updates, diagnosis of game content updates, and handling support requests.                                                                                                                                                                                                          |
+| Precondition      | Admin must be authenticated and authorized to access the main admin page and its functions.                                                                                                                                                                                                                                                                                                                                                    |
+| Scenario          | Admin logs into the system with admin credentials. The system directs the Admin to the main page dashboard. Admin chooses an activity from the dashboard: Moderate Content, View Analytics, Update Game Content, Update Diagnosis Game Content, or Handle Support Requests. Admin completes the chosen activity using the system's tools and interfaces. The system processes the changes or updates made by the Admin. The system updates the Admin with the status of the activity and logs the action. Admin logs out or chooses another activity. |
+| Postcondition     | The system reflects any changes or updates made by the Admin, maintaining data integrity and ensuring all user interactions are logged.	                                                                                                                                                                                                                                                                                                   |
+| Exceptions        | If the Admin attempts an unauthorized activity, the system restricts access and logs the attempt. If there is a system error during any activity, the system notifies the Admin and logs the error. If incorrect data is submitted, the system rejects the changes and requests the Admin to correct the data.                                                                                                                                  |
+| Related Use Cases | All specific use cases under the Admin main page (Moderate Content, View Analytics, Update Game Content, Update Diagnosis Game Content, Handle Support Requests) are interrelated as part of the Admin's responsibilities.                                                                                                                                                                                                                    |
+
+| Field             | Description                                                                                              |
+|-------------------|----------------------------------------------------------------------------------------------------------|
+| Use Case Number   | UC-18                                                                                                    |
+| Use Case Name     | Moderate Content                                                                                         |
+| Actor             | Admin                                                                                                    |
+| Description       | The administrator monitors and moderates user-generated content to maintain community standards.         |
+| Precondition      | Admin is authenticated and has the necessary permissions.                                                |
+| Scenario          | 1. The administrator reviews user submissions. 2. Flags or remove inappropriate content. 3. It warns users when necessary. 4. Communicate problems to the legal team when necessary. |
+| Postcondition     | Game content is safe and complies with community guidelines.                                             |
+| Exceptions        | Include failure to detect inappropriate content and user disputes.                         |
+| Related Use Cases | UC-20                                                                                                    |
+
+
+| Field             | Description                                                                                                  |
+|-------------------|--------------------------------------------------------------------------------------------------------------|
+| Use Case Number   | UC-19                                                                                                       |
+| Use Case Name     | View Analytics                                                                                               |
+| Actor             | Admin, Database                                                                                              |
+| Description       | Admin reviews game analytics to make informed game updates and community management decisions.              |
+| Precondition      | Analytics tools are operational and accessible. Admin is authenticated and has the necessary permissions.    |
+| Scenario          | 1. Admin logs into analytics dashboard. 2. Select desired metrics. 3. The system interprets data patterns and trends. 4. Generates reports for stakeholders.       |
+| Postcondition     | Admin has the information needed for decision-making.                                                        |
+| Exceptions        | Analytics tools are down, and data is corrupt.                                                                      |
+| Related Use Cases | UC-18, UC-20                                                                                                 |
+
+| Field             | Description                                                                                                                                                               |
+|-------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Use Case Number   | UC-20                                                                                                                                                                     |
+| Use Case Name     | Update Game Content                                                                                                                                                       |
+| Actor             | Admin                                                                                                                                                                     |
+| Description       | The Admin updates the game's content to provide new features, bug fixes, or enhancements to the players.                                                                  |
+| Precondition      | Admin is authenticated and has the necessary permissions.                                                                                                                 |
+| Scenario          | Admin logs into the admin portal. Select the content update section. Uploads new game assets or edits existing ones. Submits changes for review. Publishes the updates. |
+| Postcondition     | Game content is successfully updated.                                                                                                                                     |
+| Exceptions        | Upload fails, incorrect file format, unauthorized changes.                                                                                                                |
+| Related Use Cases | UC-18, UC-19                                                                                                                                                              |
+
+
+| Field             | Description                                                                                                                        |
+|-------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| Use Case Number   | UC-21                                                                                                                              |
+| Use Case Name     | Update Diagnosis Game Content                                                                                                      |
+| Actor             | Admin                                                                                                                              |
+| Description       | Admin updates diagnostic tools and scripts in the game to ensure proper functioning and to fix any identified issues.               |
+| Precondition      | Admin has logged in with sufficient privileges.                                                                                    |
+| Scenario          | Admin accesses the diagnostics section. Review current diagnostic tools and scripts. Implements updates or corrections. Tests the updated diagnostics. |
+| Postcondition     | Diagnostic tools are up to date.                                                                                                   |
+| Exceptions        | Diagnostics fail, and updates are not compatible.                                                                                  |
+| Related Use Cases | Handle Support Requests.                                                                                                           |
+
+
+| Field             | Description                                                                                                                                                                       |
+|-------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Use Case Number   | UC-22                                                                                                                                                                             |
+| Use Case Name     | Handle Support Request                                                                                                                                                            |
+| Actor             | Admin                                                                                                                                                                             |
+| Description       | Admin reviews and responds to user support requests submitted through the system.                                                                                                 |
+| Precondition      | Admin must be logged in and have access to the support request dashboard.                                                                                                         |
+| Scenario          | Admin logs into the system. Navigate to the support request dashboard. Selects a support request from the queue. Review the request details. Takes appropriate action to resolve the request. Updates the support request status. Communicates the resolution to the user. |
+| Postcondition     | The support request is resolved, and the user is informed of the resolution. The support request status is updated accordingly.                                                   |
+| Exceptions        | If the admin cannot resolve the request, it is escalated to a higher level. If the support request details are incomplete, the admin contacts the user for more information.      |
+| Related Use Cases | UC-4, UC-10                                                                                                                                                                       |
