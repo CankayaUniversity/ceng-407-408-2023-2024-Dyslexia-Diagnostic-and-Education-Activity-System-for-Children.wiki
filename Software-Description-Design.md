@@ -1,6 +1,6 @@
 # 1. Introduction
 ## 1.1 Purpose
-This Software Design Document is intended for the project “Dyslexia Diagnosis Tests and Educational Games,” an inclusive digital solution aimed at diagnosing and supporting children with dyslexia at four or older years old. The primary goal of this document is to provide a detailed plan for the design and development of the software. It will serve as a guide for the development and a reference for stakeholders to understand the project's design development and implementation strategies clearly.
+This Software Design Document is intended for the project “Dyslexia Diagnosis Tests and Educational Games,” an inclusive digital solution aimed at diagnosing and supporting children with dyslexia at four or older years old. The primary goal of this document is to provide a detailed plan for the design and development of the software. It will serve as a guide for the development and a reference for stakeholders to clearly understand the project's design development and implementation strategies.
 
 Dyslexia, a widespread disease affecting reading, writing, and spelling, is often misunderstood and underdiagnosed. Dyslexia is complex; it varies significantly in its presentation, making it difficult to identify with only observation. It changes differently from person to person, influenced by various factors, including language, age, and education. Due to those facts, there is a widespread lack of understanding and numerous misleading conclusions about dyslexia. Many still see it as just a reading disorder, ignoring its impacts on learning and cognition.
 
@@ -19,7 +19,7 @@ This document contains a complete description of the design of “Dyslexia Diagn
 
 ## 1.3 Overview of the software architecture
 access to the application on both mobile and desktop using ReactJS, HTML, and CSS. The business logic will access the data through RESTful APIs provided by .NET Core. OAuth and JWT will be used for user login and authorization, ensuring the application's security. All these components will be hosted on the Azure cloud service, enabling the application to run and scale online. 
-
+![sistem_mimarisi](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/109674380/4ee48f75-73a3-409b-b54d-7af821a8bb41)
 # 2. Requirements
 ## 2.1 Functional Requirements
 ### 2.1.1. User Registration and Login System
@@ -78,18 +78,43 @@ The system will be optimized for desktop and mobile devices. Performance will de
 * It operates within the constraints of web browser capabilities.
 # 3. Architecture
 ## 3.1. A High-Level Overview of the Software Architecture
+Consists of three tiers: client, server, and database. The arch project is architecture-based on a cross-platform application running on .NET Core and has a user interface developed using ReactJS, HTML, and CSS. This application will store critical data using the MySQL database, and the business logic will access this data through RESTful APIs provided by .NET Core. OAuth and JWT will be used for user login and authorization, ensuring the security of the SECU application. These components will be hosted on the Azure cloud service, enabling the application to run and scale online.
 ## 3.2. Used Technologies
+* Back-End Programming: .NET Core for application server, MySQL for Database
+* Front-End Programming: ReactJS, HTML, and CSS.
 # 4. Diagrams or Sketches of the Architecture
 ## 4.1. Class Diagram
 ## 4.2. Activity Diagram
-### 4.2.1. System Activity Diagram
-### 4.2.2. Login Activity Diagram
+### 4.2.1 System Activity Diagram
+![SystemAcitivity](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/109674380/aa050966-2ccf-4296-9078-5117ce4333ce)
+### 4.2.2 Login Activity Diagram
+![Login_acitivity](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/109674380/0b1685f7-b879-4c2e-86d8-45a24564458d)
 ### 4.2.3. Register Activity Diagram
+![register_activity](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/109674380/19ffa8f8-7576-4a9f-845c-1c947b60ae16)
 ### 4.2.4. Profile Activity Diagram
+![profile_activity](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/109674380/3530a8e2-704e-42df-9684-67c7b524d251)
+### 4.2.5. Diagnostic Tests Information Activity Diagram
+![diagnostic_info](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/109674380/85e3137e-794a-49f6-8c41-b9086d4f0257)
+### 4.2.6. Letter Matching Test Activity Diagram
+![letter_matching](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/109674380/1751930b-cbf0-4519-906c-fd66f2b604fe)
+### 4.2.7. Navigation Skills Test Activity Diagram
+![navigation_acitivity](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/109674380/83a53597-1f4b-4833-915d-df295eb8c6e5)
+### 4.2.8. Symmetry Test Activity Diagram
+![symmetry_activity](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/109674380/3467b856-efd1-41f3-9137-364c7e92d1ab)
+### 4.2.9. Educational Game Activity Diagram
+![education_game_activity](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/109674380/5ab23aea-5653-4412-9429-ca0fa87fc2aa)
+### 4.2.10. Picture Matching Game Activity Diagram
+![picture_activity](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/109674380/6b4f8d46-0c45-4d4f-b653-0e285ef6e5fb)
 ## 4.3. Sequence Diagram
 ### 4.3.1. Login Sequence Diagram
 ### 4.3.2. Register Sequence Diagram
 ### 4.3.3. Profile Sequence Diagram
+### 4.3.4 Diagnostic Tests Information Sequence Diagram
+### 4.3.5 Letter Matching Test Sequence Diagram
+### 4.3.6 Navigation Skills Test Sequence Diagram
+### 4.3.7 Symmetry Test Sequence Diagram
+### 4.3.8 Educational Game Sequence Diagram
+### 4.3.9 Picture Matching Game Sequence Diagram
 # 5. User Interface Detailed Design
 ## 5.1. Detailed design of each component
 ### 5.1.1. Login Page
