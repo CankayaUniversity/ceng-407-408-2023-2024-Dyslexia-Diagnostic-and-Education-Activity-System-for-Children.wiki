@@ -107,14 +107,23 @@ Consists of three tiers: client, server, and database. The arch project is archi
 ![picture_activity](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/109674380/6b4f8d46-0c45-4d4f-b653-0e285ef6e5fb)
 ## 4.3. Sequence Diagram
 ### 4.3.1. Login Sequence Diagram
+![login_sequence](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/053ce208-1424-4ae9-a7f7-ece3b6ca707f)
 ### 4.3.2. Register Sequence Diagram
+![register_seqeunce](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/bf1c085c-f1ef-4c1b-96e2-0399c892256f)
 ### 4.3.3. Profile Sequence Diagram
+![profile_sequence](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/3c46e87e-5bf0-4f35-8baf-99abe4914d5f)
 ### 4.3.4 Diagnostic Tests Information Sequence Diagram
+![diagnostic_test_sequence](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/ac0bc627-fa47-4f66-81fd-295f980a3d1b)
 ### 4.3.5 Letter Matching Test Sequence Diagram
+![letter_sequence](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/751efd59-03c9-4582-9b0d-e63250156d7f)
 ### 4.3.6 Navigation Skills Test Sequence Diagram
+![navigation_sequence](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/00a1bae2-6fbb-4e46-b31d-616fa453798b)
 ### 4.3.7 Symmetry Test Sequence Diagram
+![symmetry_sequence](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/b5b212c9-0b98-4a99-a667-469581eb222e)
 ### 4.3.8 Educational Game Sequence Diagram
+![education_game_sequence](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/9b259c70-6e2a-4e63-8c99-ae3396ac8890)
 ### 4.3.9 Picture Matching Game Sequence Diagram
+![picture_sequence](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/79020812/3e1caf83-c6bd-431b-8811-f5eb783586bf)
 # 5. User Interface Detailed Design
 ## 5.1. Detailed design of each component
 ### 5.1.1. Login Page
