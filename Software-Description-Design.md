@@ -131,49 +131,32 @@ Consists of three tiers: client, server, and database. The arch project is archi
 ![LoginPage](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/b5f6c585-3e94-4e71-b0d4-a169e1c452f1)
 ### 5.1.2. Registration Page
 ![Registration Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/ed7cf84c-769f-47fa-a2c6-08463fb84dba)
-
-
-
 ### 5.1.3. Privacy Agreement for Registration
 ![Privacy Agreement for Registration](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/001904a4-3b71-4963-9b7a-c4d8c31ec5db)
-
-
 ### 5.1.4. Forgot Password Page
+![Forgot Password Page1](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/b3a90342-4e39-42d6-aa2e-891fd2c0a364)
 
-
+![Forgot Password Page2](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/a25ac5f7-a09e-4374-b70d-6e2058ac44f3)
 ### 5.1.5. Main page
 ![Main Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/e127a0f4-cdfd-4ea9-96de-d3affaba6c0c)
-
-
 ### 5.1.6. Privacy Agreement for Diagnostic Tests Page
-
-
+![Privacy Agreement for Diagnostic Tests Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/360338df-4dac-4785-9d39-e70e52f3061f)
 ### 5.1.7. Letter Matching Test Information Page
-
-
-
+![Letter Matching Test Information Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/6d6c4a95-0a32-4fd4-8d8f-e8caf9fec3dc)
 ### 5.1.8. Letter Matching Test Page
 ![Letter Matching Test Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/3b9b0528-1c2a-40d3-a581-f2fddabfe26d)
-
 ### 5.1.9. Navigation Skill Test Information Page
-
-
+![Navigation Skill Test Information Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/9948ee8e-f3a7-4c64-97c5-98b75797aaf0)
 ### 5.1.10. Navigation Skill Test Page
 ![Navigation Skill Test Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/e647b81d-95ef-4daf-b681-6c6027af5419)
-
-
 ### 5.1.11. Symmetry Test Information Page
 ![Symmetry Test Information Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/2f782f55-6ccc-4205-9702-3045585c86f4)
-
-
 ### 5.1.12. Symmetry Test Page
 ![Symmetry Test Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/2336091b-a6a2-4fc7-9030-50eb6472c6d3)
-
-
 ### 5.1.13. Educational Game Page
-![Educational Game Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/ca826d1e-25cc-4c0b-a483-b2a91634c10a)
-### 5.1.14 Picture Matching Game Page
 ![Educational Game Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/2417276c-790d-4a46-bfab-0074aa2c334f)
+### 5.1.14 Picture Matching Game Page
+![Picture Matching Game Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/7d039cf2-a8f9-433b-9750-957b2b056b3d)
 # 6. Implementation
 ## 6.1. Technologies Used
 # 7. Testing
