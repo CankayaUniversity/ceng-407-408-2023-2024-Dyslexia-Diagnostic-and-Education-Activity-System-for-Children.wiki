@@ -169,7 +169,7 @@ Consists of three tiers: client, server, and database. The arch project is archi
 * Unit testing for individual components.
 * Integration testing for end-to-end system functionality.
 * User acceptance tests.
-# Conclusion 
+# 8. Conclusion 
 The Software Design Description (SDD) document is for the “Dyslexia Diagnostic Tests and Educational Games” project for dyslexic children aged four years and above. It outlines a comprehensive software development plan focused on early detection and support for children with dyslexia. The software has a user-friendly interface designed for children and includes diagnostic tests and skill-building activities. .NET Core uses a robust architecture that combines ReactJS, HTML, CSS, and MySQL with security and privacy considerations. Hosted in Azure, it provides scalability and performance. The document covers functional and non-functional requirements, user interface design, and implementation details, emphasizing accessibility, ease of use, and compliance with education and healthcare standards.
 
 
