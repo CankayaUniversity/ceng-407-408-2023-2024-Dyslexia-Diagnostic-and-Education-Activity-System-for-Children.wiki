@@ -85,6 +85,8 @@ Consists of three tiers: client, server, and database. The arch project is archi
 * Front-End Programming: ReactJS, HTML, and CSS.
 # 4. Diagrams or Sketches of the Architecture
 ## 4.1. Class Diagram
+![DyslexiaClassDiagram (2)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/63363799-95de-4b9c-8046-23d6ffec24a9)
+
 ## 4.2. Activity Diagram
 ### 4.2.1 System Activity Diagram
 ![SystemAcitivity](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/109674380/aa050966-2ccf-4296-9078-5117ce4333ce)
