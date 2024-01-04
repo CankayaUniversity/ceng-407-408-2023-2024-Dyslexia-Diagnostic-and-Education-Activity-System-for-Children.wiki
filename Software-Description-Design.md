@@ -155,11 +155,22 @@ Consists of three tiers: client, server, and database. The arch project is archi
 ![Symmetry Test Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/2336091b-a6a2-4fc7-9030-50eb6472c6d3)
 ### 5.1.13. Educational Game Page
 ![Educational Game Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/2417276c-790d-4a46-bfab-0074aa2c334f)
-### 5.1.14 Picture Matching Game Page
+### 5.1.14 Picture Matching Game Information Page
+![SON](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/1ac1126e-a64f-4238-88c5-20e1ddb3318a)
+### 5.1.15 Picture Matching Game Page
 ![Picture Matching Game Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/7d039cf2-a8f9-433b-9750-957b2b056b3d)
 # 6. Implementation
 ## 6.1. Technologies Used
+* Frontend: Angular, HTML5, CSS3, JavaScript
+* Backend: ASP.NET Core, Node.js
+* Database: My SQL
 # 7. Testing
 ## 7.1. Testing Strategies
+* Unit testing for individual components.
+* Integration testing for end-to-end system functionality.
+* User acceptance tests.
+# Conclusion 
+The Software Design Description (SDD) document is for the “Dyslexia Diagnostic Tests and Educational Games” project for dyslexic children aged four years and above. It outlines a comprehensive software development plan focused on early detection and support for children with dyslexia. The software has a user-friendly interface designed for children and includes diagnostic tests and skill-building activities. .NET Core uses a robust architecture that combines ReactJS, HTML, CSS, and MySQL with security and privacy considerations. Hosted in Azure, it provides scalability and performance. The document covers functional and non-functional requirements, user interface design, and implementation details, emphasizing accessibility, ease of use, and compliance with education and healthcare standards.
+
 
 
