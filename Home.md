@@ -28,3 +28,6 @@ Welcome to the ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity
 
 # Project Report- CENG 407 
 * [Project Report- CENG 407](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/wiki/Project-Report-CENG%E2%80%90407)
+
+# Project Prototype
+* [Project Prototype]https://www.figma.com/file/kGOsA0EtRd6LQwFLSeDXrZ/Untitled?type=design&node-id=4%3A26&mode=design&t=CrPbPjA1bmSXGfHG-1
