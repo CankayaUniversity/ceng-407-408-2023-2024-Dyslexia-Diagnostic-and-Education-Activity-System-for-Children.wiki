@@ -19,7 +19,7 @@ This document contains a complete description of the design of “Dyslexia Diagn
 
 ## 1.3 Overview of the software architecture
 access to the application on both mobile and desktop using ReactJS, HTML, and CSS. The business logic will access the data through RESTful APIs provided by .NET Core. OAuth and JWT will be used for user login and authorization, ensuring the application's security. All these components will be hosted on the Azure cloud service, enabling the application to run and scale online. 
-![sistem_mimarisi](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/109674380/4ee48f75-73a3-409b-b54d-7af821a8bb41)
+![app](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/5fe91eb8-3a73-4586-b9d5-29d9843673fb)
 # 2. Requirements
 ## 2.1 Functional Requirements
 ### 2.1.1. User Registration and Login System
