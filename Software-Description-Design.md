@@ -79,6 +79,7 @@ The system will be optimized for desktop and mobile devices. Performance will de
 # 3. Architecture
 ## 3.1. A High-Level Overview of the Software Architecture
 Consists of three tiers: client, server, and database. The arch project is architecture-based on a cross-platform application running on .NET Core and has a user interface developed using ReactJS, HTML, and CSS. This application will store critical data using the MySQL database, and the business logic will access this data through RESTful APIs provided by .NET Core. OAuth and JWT will be used for user login and authorization, ensuring the security of the SECU application. These components will be hosted on the Azure cloud service, enabling the application to run and scale online.
+![presentation](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/f336842e-41f0-4e72-bc30-f171ab11a0a9)
 ## 3.2. Used Technologies
 * Back-End Programming: .NET Core for application server, MySQL for Database
 * Front-End Programming: ReactJS, HTML, and CSS.
