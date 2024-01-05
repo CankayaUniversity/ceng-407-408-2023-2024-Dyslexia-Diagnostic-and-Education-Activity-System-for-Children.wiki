@@ -937,7 +937,7 @@ This document contains a complete description of the design of “Dyslexia Diagn
 
 ## 1.3 Overview of the software architecture
 access to the application on both mobile and desktop using ReactJS, HTML, and CSS. The business logic will access the data through RESTful APIs provided by .NET Core. OAuth and JWT will be used for user login and authorization, ensuring the application's security. All these components will be hosted on the Azure cloud service, enabling the application to run and scale online. 
-![app](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/5fe91eb8-3a73-4586-b9d5-29d9843673fb)
+![WhatsApp Görsel 2024-01-04 saat 19 58 59_e628a140](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/126468592/26464199-2f98-4bd5-9764-e33bde4e630d)
 # 2. Requirements
 ## 2.1 Functional Requirements
 ### 2.1.1. User Registration and Login System
@@ -1003,7 +1003,7 @@ Consists of three tiers: client, server, and database. The arch project is archi
 * Front-End Programming: ReactJS, HTML, and CSS.
 # 4. Diagrams or Sketches of the Architecture
 ## 4.1. Class Diagram
-![DyslexiaClassDiagram (2)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/116112022/1e7ae95d-3f2f-4d33-9bce-f7d0b6f05bac)
+![DyslexiaClassDiagram drawio](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/126468592/6099c64e-ba3d-4cce-b182-7a5a9b261140)
 ## 4.2. Activity Diagram
 ### 4.2.1 System Activity Diagram
 ![SystemAcitivity](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/assets/109674380/aa050966-2ccf-4296-9078-5117ce4333ce)
