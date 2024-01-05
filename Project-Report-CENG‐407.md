@@ -1,5 +1,5 @@
+# Project Report
 # Literature Review
-
 #  ABSTRACT
 [EN] This study examines the effects, diagnosis, and treatment of dyslexia, a neurological disorder, on children. It aims to determine how to create the most beneficial educational content for children by comparing the software tools used. The study examines dyslexia in two different areas: health and software. The health side of the study is designed to observe children with this disorder better and discuss the disease's effects on children. The software side of the study examines the software used in diagnosing and treating this disorder and the projects that have been done so far. Our study will help you to understand better what dyslexia means for children, to evaluate the tasks done in this regard, and to learn about the diversity of software.
 
