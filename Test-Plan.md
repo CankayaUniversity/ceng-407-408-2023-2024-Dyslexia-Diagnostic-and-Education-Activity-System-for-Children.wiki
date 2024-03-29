@@ -119,7 +119,7 @@ The user should be directed to the Privacy Consent page before starting the Diag
 #### 5.1.1.11. Test Agreement Button (UI.TAB)
 User Privacy Consent must be obtained.
 
-#### 5.1.1.12.Educational Game Button (UI.EGB)
+#### 5.1.1.12. Educational Game Button (UI.EGB)
 You should be directed to the page where Practice Games are listed.
 
 #### 5.1.1.13. Start Game Button (UI.SGB)
