@@ -53,17 +53,36 @@ When the game opens, two direction names should appear, and two options should b
 
 When the game opens, a half picture should appear below it, and the symmetry of the given picture should appear in the options. One of the options that occurs needs to be selected. If the user has made a selection, he/she should be able to proceed to the next testing stage with the button below.
 
-1. ### 2.4.5. Accuracy Rate Page (ARP)
+### 2.4.5. Accuracy Rate Page (ARP)
 
 When the tests are completed, the user should be able to see the accuracy percentage on this page. Information should be given depending on this accuracy rate. The user should be able to return to the main page by pressing the Return Main Page button.
 
-### 2.5. Educational Game (EG)
+## 2.5. Educational Game (EG)
 
 Practice games should be listed on the page. The user should be able to return to the home page or select one of the listed games. The user should open an information page about the game in a package. This page should provide game information and allow users to enter the game by logging in. At the same time, it should be possible to return to the games made by the user with the back button.
 
 ### 2.5.1. Picture Matching Game (PMG)
 
 When the game opens, the user should see an image with missing parts and four option buttons underneath. The correct one must be selected from the options that appear. The user must have three rights to find the correct one. If the user has made the correct choice, he/she should be able to move on to the next testing phase with the following button.
+
+# 3. Features To Be Not Tested
+
+## 3.1. User Support System (USS)
+
+Since the user support system was not yet integrated into the artificial intelligence site, it could not be predicted and tested.
+
+# 4. Item Pass/Fail Criteria
+
+To be successful in this project, our pages should work with high accuracy and suggest user templates.
+
+## 4.1. Exit Criteria
+
+* 100% of the test cases are executed 
+* All High and Medium Priority test cases passed.
+ 
+
+
+
 
 
 
