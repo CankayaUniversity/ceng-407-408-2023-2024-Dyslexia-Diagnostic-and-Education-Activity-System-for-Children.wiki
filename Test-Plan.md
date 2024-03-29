@@ -23,5 +23,26 @@ Test Design Specification outlines the methodology for testing various subfeatur
 | M       | Medium Priority: Functional issues, workaround available. |
 | L       | Low Priority: Minor error or message issue |
 
+# 2. Features To Be Tested
+## 2.1. User Interface (UI)
+
+The user interface is written in C# using the Maui template. The main menu that opens after registration has three buttons: Profile, Test, and Game. Users should receive information about an accuracy rate when they enter the testing section by applying three tests. When they enter the game section, the user must play the game they want and improve themselves.
+
+## 2.2. Login and Sign Up Screen (LSS)
+
+The login screen features three buttons to activate application access. Users are prompted to input their email address and password to log in. Should individuals not remember their password, they may respond by pressing the "I forgot my password" button and entering their e-mail address. For registration, individuals must input their personal information by clicking the "register" button and confirming the privacy and security agreement.
+
+## 2.3. Main Menu (MM)
+
+The functionality of the 'Profile' button in the main menu should include displaying the user's personal information and recognizable test scores when the button is clicked. It should also be able to update the person's name, date of birth, and gender. Privacy verification should be performed when the 'Diagnostic Tests' button clicks. The 'Educational Games' button should display a list of practice games.
+
+## 2.4. Diagnosis Tests (DT)
+When the button is pressed, information about the test is presented, and confidentiality and security agreement approval is required following health regulations. Once the three consecutive tests are completed, the user is notified of a clear result and level of dyslexia.
+
+
+
+
+
+
 
    
