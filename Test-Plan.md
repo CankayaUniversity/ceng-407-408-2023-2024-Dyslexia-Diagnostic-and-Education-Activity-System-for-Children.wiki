@@ -53,7 +53,7 @@ When the game opens, two direction names should appear, and two options should b
 
 When the game opens, a half picture should appear below it, and the symmetry of the given picture should appear in the options. One of the options that occurs needs to be selected. If the user has made a selection, he/she should be able to proceed to the next testing stage with the button below.
 
-### 2.4.5. Accuracy Rate Page (ARP)
+1. ### 2.4.5. Accuracy Rate Page (ARP)
 
 When the tests are completed, the user should be able to see the accuracy percentage on this page. Information should be given depending on this accuracy rate. The user should be able to return to the main page by pressing the Return Main Page button.
 
