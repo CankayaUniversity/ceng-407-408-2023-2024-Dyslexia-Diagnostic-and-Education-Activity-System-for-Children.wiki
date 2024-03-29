@@ -80,6 +80,59 @@ To be successful in this project, our pages should work with high accuracy and s
 * 100% of the test cases are executed 
 * All High and Medium Priority test cases passed.
  
+# 5. TEST DESIGN SPECIFICATION
+
+## 5.1. User Interface (UI)
+
+### 5.1.1. Subfeatures to be Tested
+
+#### 5.1.1.1. Login Button (UI.LB)
+When the user clicks this button, they should be directed to the Main Page.
+
+#### 5.1.1.2. Home Button (UI.HB)
+When the user clicks on the Home Button, the user should be able to return to the Main Page.
+
+#### 5.1.1.3. Create Account Button (UI.CAB)
+When the user presses this button, they should be directed to the Register Page.
+
+#### 5.1.1.4. Register Button (UI.RB)
+It should be directed to the Agreement Page, keeping the user information.
+
+#### 5.1.1.5. Register Agreement Button (UI.RAB)
+The user must register and be directed to the Login Page.
+
+#### 5.1.1.6. Forgot Password Button (UI.FPB)
+The user should be directed to the Forgot Password Page.
+
+#### 5.1.1.7. Send E-mail Button (UI.SMB)
+The link/code sent to your e-mail should be directed to the Main Page.
+
+#### 5.1.1.8. Profile Button (UI.PB)
+The user should be directed to the Profile Page, where profile information is displayed.
+
+#### 5.1.1.9. Profile Save Button (UI.PSB)
+This button records the updated parts on the Profile Page and gives a Warning.
+
+#### 5.1.1.10. Diagnostic Test Button (UI.DTB)
+The user should be directed to the Privacy Consent page before starting the Diagnostic Test.
+
+#### 5.1.1.11. Test Agreement Button (UI.TAB)
+User Privacy Consent must be obtained.
+
+#### 5.1.1.12.Educational Game Button (UI.EGB)
+You should be directed to the page where Practice Games are listed.
+
+#### 5.1.1.13. Start Game Button (UI.SGB)
+It should be directed to the page of the game to be played.
+
+#### 5.1.1.14. Continue Button (UI.CB)
+The user should be directed to the next stage of the game/test.
+
+
+
+
+
+
 
 
 
