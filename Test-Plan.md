@@ -224,14 +224,102 @@ Here is a list of all the test cases related to this feature.
 | **Expected Result** | [V01] Observe that received the confirmation message that the email was sent. |
 | **Cleanup**        | Restart the application.                     |
 
-### 5.3.8.
-### 5.3.9.
-### 5.3.10.
-### 5.3.11.
-### 5.3.12.
-### 5.3.13. 
-### 5.3.14.
+### 5.3.8. UI.PB.01
+| TC_ID      | UI.PB.01                                      |
+|------------|-----------------------------------------------|
+| **Purpose**        | The user is directed to the profile page by clicking the 'Profile' button on the Home Page. |
+| **Requirements**   | -                                           |
+| **Priority**       | Medium (M).                                 |
+| **Established Time Needed** | 1 Minute                         |
+| **Dependency**     | The user must be on the Main Page.         |
+| **Setup**          | Internet connection must be provided.      |
+| **Procedure**      | [A01] Open the Home Page.<br>[A02] Click on the 'Profile' button. |
+| **Expected Result** | [V01] Observe that the user is redirected to the profile page. |
+| **Cleanup**        | Return to the main page.                   |
+
+### 5.3.9. UI.PSB.01
+| TC_ID      | UI.PSB.01                                     |
+|------------|-----------------------------------------------|
+| **Purpose**        | When the user updates any information after viewing the name, surname, e-mail, age, gender, and diagnosis results on the profile page, the user presses the 'OK' button and receives a warning that it has been saved. |
+| **Requirements**   | UI.PB.01                                    |
+| **Priority**       | High (H).                                   |
+| **Established Time Needed** | 1 Minute                        |
+| **Dependency**     | The user must be on the profile page, and at least one information must be updated. |
+| **Setup**          | Internet connection must be provided.      |
+| **Procedure**      | [A01] Open the Profile page.<br>[A02] Update the required information (name, surname, email, age, gender, etc.).<br>[A03] Click the 'OK' button. |
+| **Expected Result** | [V01] Observe the warning message that the information has been successfully saved. |
+| **Cleanup**        | Return to the main page.                  |
+
+### 5.3.10. UI.DTB.01
+| TC_ID      | UI.DTB.01                                      |
+|------------|------------------------------------------------|
+| **Purpose**        | By clicking the 'Diagnostic Test' button from the Main Page, the user is directed to the Diagnostic Test Confirmation page. |
+| **Requirements**   | -                                            |
+| **Priority**       | Medium (M).                                  |
+| **Established Time Needed** | 1 Minute                          |
+| **Dependency**     | The user must be on the Main Page.          |
+| **Setup**          | Internet connection must be provided.       |
+| **Procedure**      | [A01] Open the Main Page.<br>[A02] Click on the 'Diagnostic Test' button.<br>[A03] Click the 'OK' button. |
+| **Expected Result** | [V01] Observe that directed to the Diagnostic Test Agreement page. |
+| **Cleanup**        | Restart the application.                     |
+
+### 5.3.11. UI.TAB.01
+| TC_ID      | UI.TAB.01                                       |
+|------------|-------------------------------------------------|
+| **Purpose**        | By clicking the 'Confirm' button on the Diagnostic Test Agreement page, the user is directed to the information page about the first test game. |
+| **Requirements**   | UI.DTB.01                                     |
+| **Priority**       | High (H).                                     |
+| **Established Time Needed** | 1 Minute                           |
+| **Dependency**     | The user must be on the Diagnostic Test Agreement page and provide privacy consent. |
+| **Setup**          | Internet connection must be provided.         |
+| **Procedure**      | [A01] Open the Diagnostic Test Agreement page.<br>[A02] Click on the privacy check box.<br>[A03] Click the ‘Agree’ button. |
+| **Expected Result** | [V01] Observe that directed to the information page about the first test game information page. |
+| **Cleanup**        | Return to the main page.                      |
+
+### 5.3.12. UI.EGB.01
+| TC_ID      | UI.EGB.01                                      |
+|------------|------------------------------------------------|
+| **Purpose**        | The user is directed to the Educational Games page by clicking the 'Educational Games' button from the Main Page. |
+| **Requirements**   | -                                            |
+| **Priority**       | Medium (M).                                  |
+| **Established Time Needed** | 1 Minute                          |
+| **Dependency**     | The user must be on the Main Page.          |
+| **Setup**          | Internet connection must be provided.       |
+| **Procedure**      | [A01] Open the Home Page.<br>[A02] Click on the 'Educational Games' button. |
+| **Expected Result** | [V01] Observe redirected to the Educational Games page. |
+| **Cleanup**        | Restart the application                      |
+
+### 5.3.13. UI.SGB.01
+| TC_ID      | UI.SGB.01                                      |
+|------------|------------------------------------------------|
+| **Purpose**        | The user is directed to the page of the selected game by pressing the 'Start Test' button from the page where game/test information is given. |
+| **Requirements**   | -                                            |
+| **Priority**       | Critical (C).                                |
+| **Established Time Needed** | 1 Minute                          |
+| **Dependency**     | The user must be on the game/test information page. |
+| **Setup**          | Internet connection must be provided.       |
+| **Procedure**      | [V01] The game/test information page should be displayed.<br>[A01] Click the 'Start Test' button. |
+| **Expected Result** | [V02] Observe that redirected to the relevant game page. |
+| **Cleanup**        | Return to the main page.                     |
+
+### 5.3.14. UI.CB.01
+| TC_ID      | UI.CB.01                                      |
+|------------|------------------------------------------------|
+| **Purpose**        | The user is directed to the next level of the game by pressing the 'Continue' button while in the game/test. |
+| **Requirements**   | -                                            |
+| **Priority**       | High (H).                                    |
+| **Established Time Needed** | 1 Minute                          |
+| **Dependency**     | The user must be in the game/test.          |
+| **Setup**          | Internet connection must be provided.       |
+| **Procedure**      | [V01] The game/test should be displayed.<br>[A01] Click the 'Continue' button. |
+| **Expected Result** | [V02] Observe that you are directed to the next level of the game. |
+| **Cleanup**        | Return to the main page.                     |
+
             
+# 6. REFERENCES
+[1]Software Requirement Description(SRS)
+[2]Software Design Description(SDD)
+[3]https://www.figma.com/file/kGOsA0EtRd6LQwFLSeDXrZ/Untitled?type=design&node-id=4%3A26&mode=design&t=CrPbPjA1bmSXGfHG-1
 
 
 
