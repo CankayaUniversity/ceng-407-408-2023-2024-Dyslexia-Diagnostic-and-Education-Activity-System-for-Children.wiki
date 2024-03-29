@@ -128,6 +128,110 @@ It should be directed to the page of the game to be played.
 #### 5.1.1.14. Continue Button (UI.CB)
 The user should be directed to the next stage of the game/test.
 
+## 5.2. Test Cases
+Here is a list of all the test cases related to this feature.
+
+## 5.3. Detailed Test Cases
+
+### 5.3.1. UI.LB.01
+| TC_ID | UI.LB.01 |
+|-------|-----------|
+| **Purpose** | The user enters the registered e-mail and password. |
+| **Requirements** | - |
+| **Priority** | Critical (C). |
+| **Established Time Needed** | 1 Minute |
+| **Dependency** | The user should be registered. |
+| **Setup** | Internet connection must be provided. |
+| **Procedure** | [A01] Open the application.<br>[A02] Enter your valid e-mail address.<br>[A03] Enter your valid password.<br>[A04] Click on the “Login” button. |
+| **Expected Result** | [V01] Observe that the login is successful and the main page appears. |
+| **Cleanup** | Restart the application |
+
+### 5.3.2. UI.HB.01
+| TC_ID      | UI.HB.01       |
+|------------|----------------|
+| **Purpose**        | The user returns to the Main Page.  |
+| **Requirements**   | -              |
+| **Priority**       | High (H).       |
+| **Established Time Needed** | 1 Minute       |
+| **Dependency**     | The user must be logged in to the application. |
+| **Setup**          | Internet connection must be provided. |
+| **Procedure**      | [A01] Click on the 'Home' button.   |
+| **Expected Result** | [V01] Observe that redirected to the Home Page. |
+| **Cleanup**        | Restart the application.   |
+
+### 5.3.3.  UI.CAB.01   
+| TC_ID      | UI.CAB.01            |
+|------------|----------------------|
+| **Purpose**        | The user is directed to the registration screen by pressing the 'Create Account' button. |
+| **Requirements**   | UI.LB.01           |
+| **Priority**       | High (H).          |
+| **Established Time Needed** | 1 Minute         |
+| **Dependency**     | The 'Login' page is required to access the button. |
+| **Setup**          | Internet connection must be provided. |
+| **Procedure**      | [A01] Open the application.<br>[A02] Click the “Create Account” button. |
+| **Expected Result** | [V01] Observe that directed to the registration page. |
+| **Cleanup**        | Restart the application.  |
+
+### 5.3.4. UI.RB.01    
+| TC_ID      | UI.RB.01                                      |
+|------------|-----------------------------------------------|
+| **Purpose**        | The user starts the registration process by entering the user name, surname, e-mail, password, password confirmation, age, and gender information. The user is directed to the privacy agreement page to confirm registration. |
+| **Requirements**   | UC.CAB.01                                   |
+| **Priority**       | Critical (C).                               |
+| **Established Time Needed** | 1 Minute                         |
+| **Dependency**     | The user registration form must be filled out. |
+| **Setup**          | Internet connection must be provided.       |
+| **Procedure**      | [V01] Open the registration form.<br>[A02] Enter the required information (name, surname, email, password, password confirmation, age, gender).<br>[A03] Click the 'Register' button. |
+| **Expected Result** | [V01] Observe that redirected to the privacy agreement page. |
+| **Cleanup**        | Restart the application.                    |
+
+### 5.3.5. UI.RAB.01    
+| TC_ID      | UI.RAB.01                                       |
+|------------|-------------------------------------------------|
+| **Purpose**        | After filling in the information on the registration page, the user gives privacy consent and is directed to the login page when the confirmation is successful. |
+| **Requirements**   | UI.RB.01                                      |
+| **Priority**       | Critical (C).                                 |
+| **Established Time Needed** | 1 Minute                           |
+| **Dependency**     | The user must have completed the registration form and clicked the 'Register' button. |
+| **Setup**          | Internet connection must be provided.         |
+| **Procedure**      | [V01] The privacy confirmation page opens.<br>[A01] Enter the privacy check box.<br>[A02] Click the 'Confirm' button. |
+| **Expected Result** | [V02] Observe that redirected to the login page. |
+| **Cleanup**        | Restart the application.                      |
+
+### 5.3.6. UI.FPB.01
+| TC_ID      | UI.FPB.01                                     |
+|------------|-----------------------------------------------|
+| **Purpose**        | The user is directed to the password reset page by clicking the 'Forgot Password' button. |
+| **Requirements**   | UI.LB.01                                    |
+| **Priority**       | Critical (C).                               |
+| **Established Time Needed** | 1 Minute                         |
+| **Dependency**     | The user must be on the login page.        |
+| **Setup**          | Internet connection must be provided.      |
+| **Procedure**      | [A01] Open the login page.<br>[A02] Click on the 'Forgot Password' button. |
+| **Expected Result** | [V02] Observe that directed to the forgot password page. |
+| **Cleanup**        | Restart the application.                    |
+
+### 5.3.7. UI.SMB.01
+| TC_ID      | UI.SMB.01                                      |
+|------------|------------------------------------------------|
+| **Purpose**        | Once the user is redirected to the 'Forgot Password' page, the user enters a valid email address and presses the 'Send Email' button. If the email address is registered, the user will be sent password reset instructions via email and notified with a message. |
+| **Requirements**   | UI.FPB.01                                     |
+| **Priority**       | Critical (C).                                |
+| **Established Time Needed** | 3 Minutes                        |
+| **Dependency**     | The user should be on the 'Forgot Password' page. |
+| **Setup**          | Internet connection must be provided.        |
+| **Procedure**      | [A01] Open the 'Forgot My Password' page.<br>[A02] Enter a valid email address.<br>[A03] Click the 'Send Email' button. |
+| **Expected Result** | [V01] Observe that received the confirmation message that the email was sent. |
+| **Cleanup**        | Restart the application.                     |
+
+### 5.3.8.
+### 5.3.9.
+### 5.3.10.
+### 5.3.11.
+### 5.3.12.
+### 5.3.13. 
+### 5.3.14.
+            
 
 
 
