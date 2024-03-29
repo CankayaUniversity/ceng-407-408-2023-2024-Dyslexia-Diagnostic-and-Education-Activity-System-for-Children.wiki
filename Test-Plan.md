@@ -24,6 +24,7 @@ Test Design Specification outlines the methodology for testing various subfeatur
 | L       | Low Priority: Minor error or message issue |
 
 # 2. Features To Be Tested
+
 ## 2.1. User Interface (UI)
 
 The user interface is written in C# using the Maui template. The main menu that opens after registration has three buttons: Profile, Test, and Game. Users should receive information about an accuracy rate when they enter the testing section by applying three tests. When they enter the game section, the user must play the game they want and improve themselves.
@@ -37,7 +38,33 @@ The login screen features three buttons to activate application access. Users ar
 The functionality of the 'Profile' button in the main menu should include displaying the user's personal information and recognizable test scores when the button is clicked. It should also be able to update the person's name, date of birth, and gender. Privacy verification should be performed when the 'Diagnostic Tests' button clicks. The 'Educational Games' button should display a list of practice games.
 
 ## 2.4. Diagnosis Tests (DT)
+
 When the button is pressed, information about the test is presented, and confidentiality and security agreement approval is required following health regulations. Once the three consecutive tests are completed, the user is notified of a clear result and level of dyslexia.
+
+### 2.4.1. Letter Matching Game (LMG)
+
+The letter image and four option buttons should appear when the game opens. One of the options must be selected. The user must click on the next button to move on to the next stage of the game.
+
+### 2.4.2. Navigation Game (NG)
+
+When the game opens, two direction names should appear, and two options should be available. The user must choose one of the two options and click the following button to move on to the next stage.
+
+### 2.4.3. Symmetry Game (SG)
+
+When the game opens, a half picture should appear below it, and the symmetry of the given picture should appear in the options. One of the options that occurs needs to be selected. If the user has made a selection, he/she should be able to proceed to the next testing stage with the button below.
+
+### 2.4.5. Accuracy Rate Page (ARP)
+
+When the tests are completed, the user should be able to see the accuracy percentage on this page. Information should be given depending on this accuracy rate. The user should be able to return to the main page by pressing the Return Main Page button.
+
+### 2.5. Educational Game (EG)
+
+Practice games should be listed on the page. The user should be able to return to the home page or select one of the listed games. The user should open an information page about the game in a package. This page should provide game information and allow users to enter the game by logging in. At the same time, it should be possible to return to the games made by the user with the back button.
+
+### 2.5.1. Picture Matching Game (PMG)
+
+When the game opens, the user should see an image with missing parts and four option buttons underneath. The correct one must be selected from the options that appear. The user must have three rights to find the correct one. If the user has made the correct choice, he/she should be able to move on to the next testing phase with the following button.
+
 
 
 
