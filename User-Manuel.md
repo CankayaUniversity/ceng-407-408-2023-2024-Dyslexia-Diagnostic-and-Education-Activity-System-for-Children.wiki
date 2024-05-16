@@ -1,0 +1,57 @@
+# 'USER’S MANUEL FOR ‘DYSLEXIA DIAGNOSTIC AND EDUCATION ACTIVITY SYSTEM FOR CHİLDREN’
+
+## General Information 
+
+The Dyslexia Diagnostic and Educational Game System is a mobile and web application designed specifically for children on the dyslexia spectrum. Dyslexia is a learning disability that affects reading and writing skills, and this app is designed to identify, support, and improve the symptoms of dyslexia. This application, which appeals to children between the ages of 4 to 11, offers special tests that can be used to determine the possibility of children having dyslexia and games that they can improve themselves with. This application, which has a user-friendly interface, allows children to enjoy using it with straightforward controls and explanatory instructions. Our application is not currently available for download, but it will soon be published on platforms such as the App Store and Google Play Store.
+
+## Login / Register Page
+
+Welcome to the login and registration page of our dyslexia support application. This page allows existing users to log in and new users to create an account. It also allows the current user to reset their password and regain access to their account if they forget it. To log in, you must enter your registered e-mail address in the "Email" field, type your password in the "Password" field, and click the "Login" button to access your account.
+
+## Create Account
+
+If you are a new user, click the "Create Account" button. You will be directed to the registration page, where you must provide the necessary information, such as your name, email address, and desired password. You must follow the on-screen instructions to complete the registration process. After following these steps, you can register by clicking the 'Register' button.
+
+## Forgot Password
+
+Click the "Forgot  Password" link if you have forgotten your password. After you enter your registered e-mail address, a code will be sent to your e-mail to reset your password and regain access to your account. You can reaccess your account with this code.
+
+
+## Home Page
+
+Welcome to the main menu. This screen is your main gateway to accessing the application's various features. Press the profile button at the top left to view and edit your profile information. You can click here to customize your account details and review your progress. You will see a quiz app on the screen's left panel. This section offers a variety of tests to help assess and understand specific learning needs. Each test is designed in a child-friendly and fun way, aiming to make the assessment experience stress-free. You will see a game application on the screen's right panel. This section presents a collection of games that aim to enhance learning through fun and interactive activities. These games reinforce learning enjoyably by covering various topics and skills. A good tip is to regularly visit the 'Profile' section to track your progress and achievements.
+
+## Privacy And License Agreement 
+Before proceeding with diagnostic testing, you must review and accept the Privacy and License Agreement. This agreement contains information about the use of your data and the terms under which the software is provided.
+
+
+## Diagnosis Tests
+
+### Letter Matching
+
+Before you start the Letter Matching test, you will be informed about the test and start the test as soon as you say 'Start Test’. Letter matching test is designed to help children improve their letter recognition skills. The task is to correctly match the letter shown on the screen from the following four options.
+
+### Navıgatıon Skıll
+
+Before starting the navigation skill test, you will be informed about the test and you will start the test as soon as you click 'Start Test'. The navigation skill test is designed to help children improve their navigation skills. You follow the instructions on the screen, choose the right direction, and move on to the next stage.
+
+### Symmetry Test
+
+Before starting the Symmetry test, you will be informed about the test and you will start the test as soon as you click 'Start Test.' The Symmetry test is designed to help children develop their visual perception skills and understanding of symmetry. The task is to correctly select the symmetrical objects among the objects shown on the screen.
+
+### Accuracy Rate
+
+Congratulations, you've completed the test! This screen shows your test results and dyslexia risk status. The top of the screen displays your accuracy rate, indicated by a "%" sign. "Your dyslexia risk rate is low! Congratulations." The statement shows that your risk of dyslexia is low. This indicates that, based on your assessment, your symptoms of dyslexia are minimal. The "Return to Home" button lets you return to the application's home page. Different tests, games, and educational materials are found on the home page.
+
+## Educational Game
+
+### Picture Matching Game 
+
+On the game screen, a dinosaur silhouette appears with various dinosaur pieces circled it. You aim to drag and drop the pieces in the circle to the correct places on the dinosaur silhouette. Each correct match earns you points. If you place it wrong, you will lose a life. You have three lives at the beginning. When you complete pairing, the "Next" button becomes active. You can switch to a new puzzle set by pressing this button.
+
+
+
+
+
+
+
