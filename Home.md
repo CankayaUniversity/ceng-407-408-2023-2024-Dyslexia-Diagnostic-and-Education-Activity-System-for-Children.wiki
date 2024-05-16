@@ -35,5 +35,5 @@ Welcome to the ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity
 # Project Prototype
 * [Project Prototype](https://www.figma.com/file/kGOsA0EtRd6LQwFLSeDXrZ/Untitled?type=design&node-id=4%3A26&mode=design&t=CrPbPjA1bmSXGfHG-1)
 
-#User Manuel
+# User Manuel
 * [User Manuel](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/wiki/User-Manuel)
