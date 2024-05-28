@@ -10,9 +10,13 @@ The Dyslexia Diagnostic and Educational Game System is a mobile and web applicat
 
 Welcome to the login and registration page of our dyslexia support application. This page allows existing users to log in and new users to create an account. It also allows the current user to reset their password and regain access to their account if they forget it. To log in, you must enter your registered e-mail address in the "Email" field, type your password in the "Password" field, and click the "Login" button to access your account.
 
+
+
 ## Create Account
 
 If you are a new user, click the "Create Account" button. You will be directed to the registration page, where you must provide the necessary information, such as your name, email address, and desired password. You must follow the on-screen instructions to complete the registration process. After following these steps, you can register by clicking the 'Register' button.
+
+<img src="https://picjj.net/images/2024/05/28/EYux7.png" alt="Ekran Resmi 2024 05 28 15.43.29" border="0">
 
 ## Forgot Password
 
