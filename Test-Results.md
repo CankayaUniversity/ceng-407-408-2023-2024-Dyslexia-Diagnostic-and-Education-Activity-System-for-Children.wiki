@@ -18,6 +18,7 @@
 | UI.EGB.01   | -            | M        | Pass   | When the user clicks the "Educational Page" button, the user is directed to the page where the practice games are listed. |
 | UI.SGB.01   | -            | C        | Pass   | The user receives the game information and is directed to the game/test page when she clicks the "Start Test" button. |
 | UI.CB.01    | -            | H        | Pass   | When the user clicks on the "Continue" button, the user is directed to the next stage of the game/test. |
+| UI.CBO.01    | -            | M        | Pass   |When the user asks a question about dyslexia, the answer is given. |
 
 
 
@@ -31,6 +32,6 @@ All of the test cases have been executed and evaluated.
 |----------|----------------|----------|--------|
 | Critical | 6              | 6        | 6      |
 | High     | 4              | 4        | 4      |
-| Medium   | 4              | 4        | 4      |
+| Medium   | 5              | 5        | 5      |
 
 
