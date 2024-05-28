@@ -4,7 +4,7 @@
 
 The Dyslexia Diagnostic and Educational Game System is a mobile and web application designed specifically for children on the dyslexia spectrum. Dyslexia is a learning disability that affects reading and writing skills, and this app is designed to identify, support, and improve the symptoms of dyslexia. This application, which appeals to children between the ages of 4 to 11, offers special tests that can be used to determine the possibility of children having dyslexia and games that they can improve themselves with. This application, which has a user-friendly interface, allows children to enjoy using it with straightforward controls and explanatory instructions. Our application is not currently available for download, but it will soon be published on platforms such as the App Store and Google Play Store.
 
-https://picjj.net/images/2024/05/28/EYNwI.webp
+<img src="https://picjj.net/images/2024/05/28/EYNwI.webp" alt="logo" border="0">
 
 ## Login / Register Page
 
