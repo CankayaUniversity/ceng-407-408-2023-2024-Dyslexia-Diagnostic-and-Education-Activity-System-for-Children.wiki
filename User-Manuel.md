@@ -13,7 +13,6 @@ Welcome to the login and registration page of our dyslexia support application. 
 <img src="https://picjj.net/images/2024/05/28/EY02P.png" alt="Ekran Resmi 2024 05 28 15.46.37" border="0">
 
 
-
 ## Create Account
 
 If you are a new user, click the "Create Account" button. You will be directed to the registration page, where you must provide the necessary information, such as your name, email address, and desired password. You must follow the on-screen instructions to complete the registration process. After following these steps, you can register by clicking the 'Register' button.
@@ -24,7 +23,7 @@ If you are a new user, click the "Create Account" button. You will be directed t
 
 Click the "Forgot  Password" link if you have forgotten your password. After you enter your registered e-mail address, a code will be sent to your e-mail to reset your password and regain access to your account. You can reaccess your account with this code.
 
-
+<img src="https://picjj.net/images/2024/05/29/EodPP.jpeg" alt="resim 9999" border="0">
 
 
 
