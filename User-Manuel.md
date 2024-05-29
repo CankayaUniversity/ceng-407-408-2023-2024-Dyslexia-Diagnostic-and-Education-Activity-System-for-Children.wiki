@@ -75,6 +75,7 @@ Before starting the Symmetry test, you will be informed about the test and you w
 
 Congratulations, you've completed the test! This screen shows your test results and dyslexia risk status. The top of the screen displays your accuracy rate, indicated by a "%" sign. "Your dyslexia risk rate is low! Congratulations." The statement shows that your risk of dyslexia is low. This indicates that, based on your assessment, your symptoms of dyslexia are minimal. The "Return to Home" button lets you return to the application's home page. Different tests, games, and educational materials are found on the home page.
 
+<img src="https://picjj.net/images/2024/05/29/EoJDl.jpeg" alt="resim 7777" border="0">
 
 
 ## Educational Game
