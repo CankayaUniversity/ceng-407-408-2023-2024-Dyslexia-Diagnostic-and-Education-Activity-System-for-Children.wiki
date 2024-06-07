@@ -46,3 +46,17 @@ Welcome to the ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity
 
 # User Manuel
 * [User Manuel](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/wiki/User-Manuel)
+
+# Project Poster 
+* [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/wiki/Project-Poster)
+
+# Project Demo Video Link
+* [Project Demo Video Link](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/wiki/Demo-Video-Link)
+
+# ChatBox Documentation Extra
+* [ChatBox Documentation Extra](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/wiki/ChatBOX-Documentation-Extra)
+
+
+
+
+
