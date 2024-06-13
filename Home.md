@@ -56,6 +56,9 @@ Welcome to the ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity
 # ChatBox Documentation Extra
 * [ChatBox Documentation Extra](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/wiki/ChatBOX-Documentation-Extra)
 
+# CENG 408 Presentation
+* [CENG 408 Presentation](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Dyslexia-Diagnostic-and-Education-Activity-System-for-Children/wiki/CENG-408-Presentation)
+
 
 
 
